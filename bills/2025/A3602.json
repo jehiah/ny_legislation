@@ -1,10 +1,11 @@
 {
  "PrintNo":"A3602","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-29T10:13:01.455123Z",
- "Status":"PASSED_SENATE",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-19","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-20"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-20"},{"Type":"IN_SENATE_COMM","Date":"2026-05-20","Committee":"Aging"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO AGING","Date":"2025-01-29","Chamber":"ASSEMBLY"},
@@ -20,7 +21,8 @@
   {"Text":"SUBSTITUTED FOR S6043","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"3RD READING CAL.1712","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

@@ -1,11 +1,12 @@
 {
  "PrintNo":"A1740","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-14T09:49:07.435401Z","Status":"PASSED_SENATE",
+ "Published":"2025-01-14T09:49:07.435401Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-06-13","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-07"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-04-28"},
   {"Type":"IN_SENATE_COMM","Date":"2026-04-28","Committee":"Women's Issues"},
-  {"Type":"SENATE_FLOOR","Date":"2026-05-07"},{"Type":"PASSED_SENATE","Date":"2026-05-07"}
+  {"Type":"SENATE_FLOOR","Date":"2026-05-07"},{"Type":"PASSED_SENATE","Date":"2026-05-07"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO GOVERNMENTAL OPERATIONS","Date":"2025-01-14","Chamber":"ASSEMBLY"},
@@ -24,7 +25,8 @@
   {"Text":"SUBSTITUTED FOR S3866B","Date":"2026-05-07","Chamber":"SENATE","Version":"A"},
   {"Text":"3RD READING CAL.846","Date":"2026-05-07","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-05-07","Chamber":"SENATE","Version":"A"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-07","Chamber":"SENATE","Version":"A"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-07","Chamber":"SENATE","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {
@@ -238,7 +240,7 @@
   {"ID":896,"Name":"Latrice Walker","Short":"WALKER"},{"ID":1141,"Name":"Al Taylor","Short":"TAYLOR"},
   {"ID":1525,"Name":"Steven Raga","Short":"RAGA"},{"ID":1506,"Name":"Manny De Los Santos","Short":"DE LOS SANTOS"},
   {"ID":484,"Name":"David Weprin","Short":"WEPRIN"},{"ID":474,"Name":"Charles Lavine","Short":"LAVINE"},
-  {"ID":665,"Name":"Steven Otis","Short":"OTIS"}
+  {"ID":665,"Name":"Steven Otis","Short":"OTIS"},{"ID":1539,"Name":"Christopher Eachus","Short":"EACHUS"}
  ],
  "Title":"Provides access to menstrual products in toilet facilities in certain public buildings",
  "Summary":"Provides access to menstrual products in toilet facilities in public buildings owned or leased by the state that are determined to be opened to the public; requires reporting.",

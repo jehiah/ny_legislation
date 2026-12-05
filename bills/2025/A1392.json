@@ -1,10 +1,11 @@
 {
  "PrintNo":"A1392","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-09T12:38:15.792747Z",
- "Status":"PASSED_SENATE",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Energy"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-03-19"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-23"},{"Type":"IN_SENATE_COMM","Date":"2026-03-23","Committee":"Finance"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2025-01-09","Chamber":"ASSEMBLY"},
@@ -17,7 +18,8 @@
   {"Text":"SUBSTITUTED FOR S5510","Date":"2026-06-03","Chamber":"SENATE"},
   {"Text":"3RD READING CAL.1616","Date":"2026-06-03","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-03","Chamber":"SENATE"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

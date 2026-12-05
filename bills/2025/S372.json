@@ -1,10 +1,11 @@
 {
  "PrintNo":"S372","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2024-12-30T11:35:35.782641Z","Status":"ASSEMBLY_FLOOR",
+ "Published":"2024-12-30T11:35:35.782641Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Labor"},{"Type":"SENATE_FLOOR","Date":"2026-02-03"},
   {"Type":"PASSED_SENATE","Date":"2026-02-11"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-11","Committee":"Codes"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-02-26"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-02-26"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2025-01-08","Chamber":"SENATE"},
@@ -30,7 +31,10 @@
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-02-11","Chamber":"SENATE","Version":"A"},
   {"Text":"REFERRED TO CODES","Date":"2026-02-11","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"SUBSTITUTED FOR A6480A","Date":"2026-02-26","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"ORDERED TO THIRD READING CAL.160","Date":"2026-02-26","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"ORDERED TO THIRD READING CAL.160","Date":"2026-02-26","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"PASSED ASSEMBLY","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {

@@ -1,11 +1,12 @@
 {
  "PrintNo":"S1287","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-09T09:31:08.66868Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-09T09:31:08.66868Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-08","Committee":"Health"},{"Type":"SENATE_FLOOR","Date":"2026-02-09"},
   {"Type":"PASSED_SENATE","Date":"2026-02-10"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-10","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-03-10"},{"Type":"PASSED_ASSEMBLY","Date":"2026-03-10"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-03-10"},{"Type":"PASSED_ASSEMBLY","Date":"2026-03-10"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-01-09","Chamber":"SENATE"},
@@ -33,7 +34,8 @@
   {"Text":"SUBSTITUTED FOR A1296B","Date":"2026-03-10","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"ORDERED TO THIRD READING CAL.47","Date":"2026-03-10","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-03-10","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-03-10","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-03-10","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

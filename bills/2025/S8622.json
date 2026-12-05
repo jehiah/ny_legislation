@@ -1,10 +1,11 @@
 {
  "PrintNo":"S8622","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-12-17T14:16:16.955834Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Health",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Women's Issues"},
   {"Type":"SENATE_FLOOR","Date":"2026-03-30"},{"Type":"PASSED_SENATE","Date":"2026-04-27"},
-  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-27","Committee":"Health"}
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-27","Committee":"Health"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},
+  {"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO RULES","Date":"2025-12-17","Chamber":"SENATE"},
@@ -14,7 +15,12 @@
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-03-30","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-04-27","Chamber":"SENATE"},
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-04-27","Chamber":"SENATE"},
-  {"Text":"REFERRED TO HEALTH","Date":"2026-04-27","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO HEALTH","Date":"2026-04-27","Chamber":"ASSEMBLY"},
+  {"Text":"SUBSTITUTED FOR A3508","Date":"2026-06-02","Chamber":"ASSEMBLY"},
+  {"Text":"ORDERED TO THIRD READING RULES CAL.333","Date":"2026-06-02","Chamber":"ASSEMBLY"},
+  {"Text":"PASSED ASSEMBLY","Date":"2026-06-02","Chamber":"ASSEMBLY"},
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-02","Chamber":"ASSEMBLY"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE"}
  ],
  "Votes":[
   {

@@ -1,11 +1,12 @@
 {
  "PrintNo":"A10135","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-02-04T16:07:55.139782Z",
- "Status":"PASSED_SENATE",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-04","Committee":"Energy"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-02-26"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-04"},
   {"Type":"IN_SENATE_COMM","Date":"2026-03-04","Committee":"Energy And Telecommunications"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2026-02-04","Chamber":"ASSEMBLY"},
@@ -17,7 +18,8 @@
   {"Text":"SUBSTITUTED FOR S9122","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"3RD READING CAL.1213","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

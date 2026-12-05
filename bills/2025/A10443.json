@@ -1,10 +1,11 @@
 {
  "PrintNo":"A10443","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2026-03-06T09:36:46.657636Z","Status":"PASSED_SENATE",
+ "Published":"2026-03-06T09:36:46.657636Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-29","Committee":"Codes"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-11"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-14"},{"Type":"IN_SENATE_COMM","Date":"2026-05-14","Committee":"Insurance"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2026-03-06","Chamber":"ASSEMBLY"},
@@ -18,7 +19,8 @@
   {"Text":"SUBSTITUTED FOR S9746A","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"3RD READING CAL.887","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {
