@@ -1,9 +1,10 @@
 {
  "PrintNo":"S7495","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-04-17T16:06:55.655076Z","Status":"PASSED_SENATE",
+ "Published":"2025-04-17T16:06:55.655076Z","Status":"IN_ASSEMBLY_COMM","Committee":"Health",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-05-01","Committee":"Women's Issues"},
-  {"Type":"SENATE_FLOOR","Date":"2026-05-27"},{"Type":"PASSED_SENATE","Date":"2026-06-02"}
+  {"Type":"SENATE_FLOOR","Date":"2026-05-27"},{"Type":"PASSED_SENATE","Date":"2026-06-02"},
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-02","Committee":"Health"}
  ],
  "Actions":[
   {"Text":"REFERRED TO WOMEN'S ISSUES","Date":"2025-04-17","Chamber":"SENATE"},
@@ -14,7 +15,8 @@
   {"Text":"2ND REPORT CAL.","Date":"2026-05-26","Chamber":"SENATE","Version":"A"},
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-05-27","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-06-02","Chamber":"SENATE","Version":"A"},
-  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-06-02","Chamber":"SENATE","Version":"A"}
+  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-06-02","Chamber":"SENATE","Version":"A"},
+  {"Text":"REFERRED TO HEALTH","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {

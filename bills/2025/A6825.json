@@ -1,7 +1,10 @@
 {
  "PrintNo":"A6825","Version":"C","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-03-14T10:15:14.906743Z","Status":"IN_ASSEMBLY_COMM","Committee":"Agriculture",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-19","Committee":"Agriculture"}],
+ "Published":"2025-03-14T10:15:14.906743Z","Status":"ASSEMBLY_FLOOR",
+ "Milestones":[
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-19","Committee":"Agriculture"},
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-02-26"}
+ ],
  "Actions":[
   {"Text":"REFERRED TO AGRICULTURE","Date":"2025-03-14","Chamber":"ASSEMBLY"},
   {"Text":"AMEND AND RECOMMIT TO AGRICULTURE","Date":"2025-05-07","Chamber":"ASSEMBLY"},
@@ -11,12 +14,32 @@
   {"Text":"PRINT NUMBER 6825B","Date":"2026-02-03","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"AMEND (T) AND RECOMMIT TO AGRICULTURE","Date":"2026-02-19","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PRINT NUMBER 6825C","Date":"2026-02-19","Chamber":"ASSEMBLY","Version":"C"},
-  {"Text":"REPORTED","Date":"2026-02-25","Chamber":"ASSEMBLY","Version":"C"}
+  {"Text":"REPORTED","Date":"2026-02-25","Chamber":"ASSEMBLY","Version":"C"},
+  {"Text":"ADVANCED TO THIRD READING CAL.272","Date":"2026-02-26","Chamber":"ASSEMBLY","Version":"C"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"Favorable","Date":"2026-02-25","Chamber":"ASSEMBLY","Committee":"AGRICULTURE",
+   "Votes":[
+    {"ID":576,"Short":"LUPARDO","Vote":"Aye"},{"ID":520,"Short":"ROSENTHAL","Vote":"Aye"},
+    {"ID":625,"Short":"BARRETT","Vote":"Aye"},{"ID":571,"Short":"STIRPE","Vote":"Aye"},
+    {"ID":886,"Short":"WOERNER","Vote":"Aye"},{"ID":1116,"Short":"WILLIAMS","Vote":"Aye"},
+    {"ID":1482,"Short":"KELLES","Vote":"Aye"},{"ID":1477,"Short":"SEPTIMO","Vote":"Aye"},
+    {"ID":1473,"Short":"ZINERMAN","Vote":"Aye"},{"ID":1508,"Short":"CUNNINGHAM","Vote":"Aye"},
+    {"ID":1525,"Short":"RAGA","Vote":"Aye"},{"ID":1564,"Short":"KAY","Vote":"Aye"},
+    {"ID":1553,"Short":"SCHIAVONI","Vote":"Aye"},{"ID":1573,"Short":"CASHMAN","Vote":"Aye"},
+    {"ID":1576,"Short":"MORENO","Vote":"Aye"},{"ID":1152,"Short":"TAGUE","Vote":"Nay"},
+    {"ID":589,"Short":"HAWLEY","Vote":"Nay"},{"ID":469,"Short":"FITZPATRICK","Vote":"Nay"},
+    {"ID":1125,"Short":"MILLER","Vote":"Nay"},{"ID":1483,"Short":"LEMONDES","Vote":"Nay"},
+    {"ID":631,"Short":"BLANKENBUSH","Vote":"Excused"},{"ID":1249,"Short":"BUTTENSCHON","Vote":"Excused"},
+    {"ID":1464,"Short":"GIGLIO","Vote":"Excused"}
+   ]
+  }
  ],
  "Sponsors":[{"ID":886,"Name":"Carrie Woerner","Short":"WOERNER"}],
  "Title":"Prohibits the misrepresentation or collection of certain fees related to the delivery, usage, and storage of liquefied petroleum",
  "Summary":"Prohibits the misrepresentation or collection of certain fees related to the delivery, usage, and storage of liquified petroleum.",
  "LawSection":"Agriculture and Markets Law","LawCode":"Amd §192-e, Ag & Mkts L",
  "ActClause":"AN ACT to amend the agriculture and markets law, in relation to fees related to liquefied petroleum",
- "PreviousVersions":["A10432-2023"]
+ "SameAsPrintNo":"S1783-2025","PreviousVersions":["A10432-2023"]
 }

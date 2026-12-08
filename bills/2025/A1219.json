@@ -1,9 +1,8 @@
 {
- "PrintNo":"A1219","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-09T10:39:56.051536Z",
- "Status":"IN_SENATE_COMM","Committee":"Judiciary",
+ "PrintNo":"A1219","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-01-09T10:39:56.051536Z","Status":"ASSEMBLY_FLOOR",
  "Milestones":[
-  {"Type":"IN_ASSEMBLY_COMM","Date":"2025-01-09","Committee":"Judiciary"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-07"},
-  {"Type":"PASSED_ASSEMBLY","Date":"2026-03-25"},{"Type":"IN_SENATE_COMM","Date":"2026-03-25","Committee":"Judiciary"}
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2025-01-09","Committee":"Judiciary"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-13"}
  ],
  "Actions":[
   {"Text":"REFERRED TO JUDICIARY","Date":"2025-01-09","Chamber":"ASSEMBLY"},
@@ -17,7 +16,11 @@
   {"Text":"ORDERED TO THIRD READING CAL.43","Date":"2026-01-07","Chamber":"ASSEMBLY"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-03-25","Chamber":"ASSEMBLY"},
   {"Text":"DELIVERED TO SENATE","Date":"2026-03-25","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO JUDICIARY","Date":"2026-03-25","Chamber":"SENATE"}
+  {"Text":"REFERRED TO JUDICIARY","Date":"2026-03-25","Chamber":"SENATE"},
+  {"Text":"RECALLED FROM SENATE","Date":"2026-05-13","Chamber":"ASSEMBLY"},
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-13","Chamber":"SENATE"},
+  {"Text":"VOTE RECONSIDERED - RESTORED TO THIRD READING","Date":"2026-05-13","Chamber":"ASSEMBLY"},
+  {"Text":"AMENDED ON THIRD READING 1219A","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {
@@ -67,6 +70,22 @@
     {"ID":484,"Short":"WEPRIN","Vote":"Excused"},{"ID":610,"Short":"BRAUNSTEIN","Vote":"Excused"},
     {"ID":1486,"Short":"LUNSFORD","Vote":"Excused"}
    ]
+  },
+  {
+   "VoteType":"","Date":"2026-05-13","Chamber":"ASSEMBLY","Committee":"JUDICIARY",
+   "Votes":[
+    {"ID":474,"Short":"LAVINE","Vote":"Aye"},{"ID":1475,"Short":"TANNOUSIS","Vote":"Aye"},
+    {"ID":1127,"Short":"WALSH","Vote":"Aye"},{"ID":0,"Short":"BROWN","Vote":"Aye"},
+    {"ID":675,"Short":"STECK","Vote":"Aye"},{"ID":1150,"Short":"MIKULIN","Vote":"Aye"},
+    {"ID":906,"Short":"SEAWRIGHT","Vote":"Aye"},{"ID":1148,"Short":"SMITH","Vote":"Aye"},
+    {"ID":896,"Short":"WALKER","Vote":"Aye"},{"ID":1570,"Short":"MOLITOR","Vote":"Aye"},
+    {"ID":1255,"Short":"MCMAHON","Vote":"Aye"},{"ID":1472,"Short":"MITAYNES","Vote":"Aye"},
+    {"ID":1470,"Short":"RAJKUMAR","Vote":"Aye"},{"ID":907,"Short":"SIMON","Vote":"Aye"},
+    {"ID":1258,"Short":"SAYEGH","Vote":"Aye"},{"ID":1545,"Short":"BERGER","Vote":"Aye"},
+    {"ID":1535,"Short":"SHIMSKY","Vote":"Aye"},{"ID":0,"Short":"CARROLL","Vote":"Aye"},
+    {"ID":484,"Short":"WEPRIN","Vote":"Excused"},{"ID":610,"Short":"BRAUNSTEIN","Vote":"Excused"},
+    {"ID":1486,"Short":"LUNSFORD","Vote":"Excused"}
+   ]
   }
  ],
  "Sponsors":[
@@ -74,8 +93,9 @@
   {"ID":571,"Name":"Albert A. Stirpe","Short":"STIRPE"},{"ID":633,"Name":"Harry B. Bronson","Short":"BRONSON"}
  ],
  "Title":"Relates to providing for vacation of an arbitration award on the ground that the arbitrator was affiliated with a party, or has a financial interest in a party or the outcome",
- "Summary":"Requires disclosure of possible conflicts; provides for the vacating of an arbitration award on the ground that the arbitrator was affiliated in any way with any party, or has a financial interest directly or indirectly in any party or in the outcome of the arbitration.",
+ "Summary":"Requires disclosure of possible conflicts of an arbitrator; provides for the vacating of an arbitration award on the ground that the arbitrator was affiliated in any way with any party, or has a financial interest directly or indirectly in any party or in the outcome of the arbitration.",
  "LawSection":"Civil Practice Law and Rules","LawCode":"Add Art 75 §7500, §7505-a, amd §7501, CPLR",
  "ActClause":"AN ACT to amend the civil practice law and rules, in relation to grounds for vacating an arbitration award on the basis of partiality of the arbitrator",
+ "SameAsPrintNo":"S86-2025",
  "PreviousVersions":["A7002-2011","A4789-2013","A2742-2015","A6637-2017","A3337-2019","A1605-2021","A925-2023"]
 }

@@ -1,7 +1,7 @@
 {
  "PrintNo":"S7544","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-04-22T14:21:05.069987Z","Status":"IN_SENATE_COMM","Committee":"Rules",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-06-03","Committee":"Rules"}],
+ "Published":"2025-04-22T14:21:05.069987Z","Status":"SENATE_FLOOR",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-06-03","Committee":"Rules"},{"Type":"SENATE_FLOOR","Date":"2026-06-03"}],
  "Actions":[
   {"Text":"REFERRED TO WOMEN'S ISSUES","Date":"2025-04-22","Chamber":"SENATE"},
   {"Text":"AMEND (T) AND RECOMMIT TO WOMEN'S ISSUES","Date":"2025-04-23","Chamber":"SENATE"},
@@ -9,7 +9,9 @@
   {"Text":"REFERRED TO WOMEN'S ISSUES","Date":"2026-01-07","Chamber":"SENATE","Version":"A"},
   {"Text":"AMEND AND RECOMMIT TO WOMEN'S ISSUES","Date":"2026-05-29","Chamber":"SENATE","Version":"A"},
   {"Text":"PRINT NUMBER 7544B","Date":"2026-05-29","Chamber":"SENATE","Version":"B"},
-  {"Text":"COMMITTEE DISCHARGED AND COMMITTED TO RULES","Date":"2026-06-03","Chamber":"SENATE","Version":"B"}
+  {"Text":"COMMITTEE DISCHARGED AND COMMITTED TO RULES","Date":"2026-06-03","Chamber":"SENATE","Version":"B"},
+  {"Text":"ORDERED TO THIRD READING CAL.1626","Date":"2026-06-03","Chamber":"SENATE","Version":"B"},
+  {"Text":"SUBSTITUTED BY A1541B","Date":"2026-06-03","Chamber":"SENATE","Version":"B"}
  ],
  "Sponsors":[
   {"ID":1500,"Name":"Samra Brouk","Short":"BROUK"},{"ID":1504,"Name":"Cordell Cleare","Short":"CLEARE"},

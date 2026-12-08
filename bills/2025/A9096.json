@@ -4,7 +4,32 @@
  "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Corporations, Authorities And Commissions"}],
  "Actions":[
   {"Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2025-09-12","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2026-01-07","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2026-01-07","Chamber":"ASSEMBLY"},
+  {
+   "Text":"HELD FOR CONSIDERATION IN CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2026-05-11",
+   "Chamber":"ASSEMBLY"
+  }
+ ],
+ "Votes":[
+  {
+   "VoteType":"Held for Consideration","Date":"2026-05-11","Chamber":"ASSEMBLY",
+   "Committee":"CORPORATIONS, AUTHORITIES AND COMMISSIONS",
+   "Votes":[
+    {"ID":610,"Short":"BRAUNSTEIN","Vote":"Aye"},{"ID":1534,"Short":"ZACCARO","Vote":"Aye"},
+    {"ID":665,"Short":"OTIS","Vote":"Aye"},{"ID":669,"Short":"ROZIC","Vote":"Aye"},
+    {"ID":659,"Short":"KIM","Vote":"Aye"},{"ID":1460,"Short":"CLARK","Vote":"Aye"},
+    {"ID":1131,"Short":"PHEFFER AMATO","Vote":"Aye"},{"ID":0,"Short":"CARROLL","Vote":"Aye"},
+    {"ID":1244,"Short":"FALL","Vote":"Aye"},{"ID":1473,"Short":"ZINERMAN","Vote":"Aye"},
+    {"ID":1503,"Short":"TAPIA","Vote":"Aye"},{"ID":1259,"Short":"JACOBSON","Vote":"Aye"},
+    {"ID":1535,"Short":"SHIMSKY","Vote":"Aye"},{"ID":1532,"Short":"SIMONE","Vote":"Aye"},
+    {"ID":1487,"Short":"CONRAD","Vote":"Aye"},{"ID":1562,"Short":"WRIGHT","Vote":"Aye"},
+    {"ID":1483,"Short":"LEMONDES","Vote":"Nay"},{"ID":631,"Short":"BLANKENBUSH","Vote":"Nay"},
+    {"ID":636,"Short":"FRIEND","Vote":"Nay"},{"ID":1481,"Short":"ANGELINO","Vote":"Nay"},
+    {"ID":1485,"Short":"JENSEN","Vote":"Nay"},{"ID":1566,"Short":"BAILEY","Vote":"Nay"},
+    {"ID":1542,"Short":"BEEPHAN","Vote":"Nay"},{"ID":1511,"Short":"BLUMENCRANZ","Vote":"Excused"},
+    {"ID":1468,"Short":"GONZALEZ-ROJAS","Vote":"Excused"},{"ID":1531,"Short":"BORES","Vote":"Absent"}
+   ]
+  }
  ],
  "Sponsors":[
   {"ID":1542,"Name":"Anil Beephan Jr.","Short":"BEEPHAN"},{"ID":1481,"Name":"Joe Angelino","Short":"ANGELINO"},
@@ -20,5 +45,6 @@
  "Title":"Requires electric utility corporations, energy services companies and municipalities to provide an itemized breakdown on all monthly bills",
  "Summary":"Requires electric utility corporations, energy services companies and municipalities to provide an itemized breakdown on all monthly bills detailing infrastructure costs, contributions to the New York Power Authority, and other public utility investments.",
  "LawSection":"Public Service Law","LawCode":"Amd §44, Pub Serv L",
- "ActClause":"AN ACT to amend the public service law, in relation to requiring electric utility corporations, energy services companies and municipalities to provide an itemized breakdown on monthly bills detailing infrastructure costs, contributions to the New York Power Authority, and other public utility investments"
+ "ActClause":"AN ACT to amend the public service law, in relation to requiring electric utility corporations, energy services companies and municipalities to provide an itemized breakdown on monthly bills detailing infrastructure costs, contributions to the New York Power Authority, and other public utility investments",
+ "SameAsPrintNo":"S8936-2025"
 }

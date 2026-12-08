@@ -1,10 +1,28 @@
 {
- "PrintNo":"A1037","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-08T10:26:39.759234Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Governmental Operations",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Governmental Operations"}],
+ "PrintNo":"A1037","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-01-08T10:26:39.759234Z","Status":"IN_ASSEMBLY_COMM","Committee":"Codes",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-12","Committee":"Codes"}],
  "Actions":[
   {"Text":"REFERRED TO GOVERNMENTAL OPERATIONS","Date":"2025-01-08","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO GOVERNMENTAL OPERATIONS","Date":"2026-01-07","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO GOVERNMENTAL OPERATIONS","Date":"2026-01-07","Chamber":"ASSEMBLY"},
+  {"Text":"AMEND AND RECOMMIT TO GOVERNMENTAL OPERATIONS","Date":"2026-01-08","Chamber":"ASSEMBLY"},
+  {"Text":"PRINT NUMBER 1037A","Date":"2026-01-08","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"REPORTED REFERRED TO CODES","Date":"2026-01-12","Chamber":"ASSEMBLY","Version":"A"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"Favorable refer to committee Codes","Date":"2026-01-12","Chamber":"ASSEMBLY",
+   "Committee":"GOVERNMENTAL OPERATIONS",
+   "Votes":[
+    {"ID":662,"Short":"MCDONALD","Vote":"Aye"},{"ID":519,"Short":"GLICK","Vote":"Aye"},
+    {"ID":659,"Short":"KIM","Vote":"Aye"},{"ID":0,"Short":"BICHOTTE HERMEL","Vote":"Aye"},
+    {"ID":1116,"Short":"WILLIAMS","Vote":"Aye"},{"ID":1525,"Short":"RAGA","Vote":"Aye"},
+    {"ID":1532,"Short":"SIMONE","Vote":"Aye"},{"ID":1535,"Short":"SHIMSKY","Vote":"Aye"},
+    {"ID":1554,"Short":"KASSAY","Vote":"Aye"},{"ID":1557,"Short":"BURROUGHS","Vote":"Aye"},
+    {"ID":1542,"Short":"BEEPHAN","Vote":"Nay"},{"ID":1480,"Short":"SIMPSON","Vote":"Nay"},
+    {"ID":1527,"Short":"NOVAKHOV","Vote":"Nay"},{"ID":1556,"Short":"NORBER","Vote":"Nay"}
+   ]
+  }
  ],
  "Sponsors":[
   {"ID":659,"Name":"Ron Kim","Short":"KIM"},{"ID":457,"Name":"Vivian Cook","Short":"COOK"},
@@ -12,8 +30,8 @@
   {"ID":1525,"Name":"Steven Raga","Short":"RAGA"},{"ID":907,"Name":"Jo Anne Simon","Short":"SIMON"}
  ],
  "Title":"Prohibits an employer, licensing agency or employment agency from requesting or requiring that a prospective employee disclose certain personal information",
- "Summary":"Prohibits an employer, licensing agency or employment agency from requesting or requiring that a prospective employee disclose their age, date of birth or date of graduation from an educational institution on an initial employment application or during an interview, except in the case of a bona fide occupational qualification or need.",
+ "Summary":"Prohibits an employer, licensing agency or employment agency from requesting or requiring that a prospective employee disclose their date of graduation from an educational institution on an initial employment application or during an interview, except in the case of a bona fide occupational qualification or need.",
  "LawSection":"Executive Law","LawCode":"Amd §296, Exec L",
- "ActClause":"AN ACT to amend the executive law, in relation to prohibiting an employer, licensing agency or employment agency from requesting or requiring that a prospective employee disclose their age, date of birth or date of graduation from an educational institution on an initial employment application or during an interview, except in the case of a bona fide occupational qualification or need",
- "SameAsPrintNo":"S2271-2025","PreviousVersions":["S7303-2019","A7550-2021","A5178-2023"]
+ "ActClause":"AN ACT to amend the executive law, in relation to prohibiting an employer, licensing agency or employment agency from requesting or requiring that a prospective employee disclose their date of graduation from an educational institution on an initial employment application or during an interview, except in the case of a bona fide occupational qualification or need",
+ "PreviousVersions":["S7303-2019","A7550-2021","A5178-2023"]
 }

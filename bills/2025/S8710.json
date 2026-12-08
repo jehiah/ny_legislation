@@ -1,10 +1,10 @@
 {
  "PrintNo":"S8710","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2026-01-07T13:45:29.329079Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Energy",
+ "Status":"ASSEMBLY_FLOOR",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Energy And Telecommunications"},
   {"Type":"SENATE_FLOOR","Date":"2026-03-26"},{"Type":"PASSED_SENATE","Date":"2026-04-15"},
-  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-16","Committee":"Energy"}
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-16","Committee":"Energy"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-12"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY AND TELECOMMUNICATIONS","Date":"2026-01-07","Chamber":"SENATE"},
@@ -13,7 +13,9 @@
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-03-26","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-04-15","Chamber":"SENATE"},
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-04-15","Chamber":"SENATE"},
-  {"Text":"REFERRED TO ENERGY","Date":"2026-04-16","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO ENERGY","Date":"2026-04-16","Chamber":"ASSEMBLY"},
+  {"Text":"SUBSTITUTED FOR A11045","Date":"2026-05-12","Chamber":"ASSEMBLY"},
+  {"Text":"ORDERED TO THIRD READING CAL.492","Date":"2026-05-12","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

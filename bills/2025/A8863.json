@@ -1,10 +1,12 @@
 {
- "PrintNo":"A8863","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-06-09T17:26:45.593607Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Judiciary",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Judiciary"}],
+ "PrintNo":"A8863","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-06-09T17:26:45.593607Z","Status":"IN_ASSEMBLY_COMM","Committee":"Judiciary",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-15","Committee":"Judiciary"}],
  "Actions":[
   {"Text":"REFERRED TO JUDICIARY","Date":"2025-06-09","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO JUDICIARY","Date":"2026-01-07","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO JUDICIARY","Date":"2026-01-07","Chamber":"ASSEMBLY"},
+  {"Text":"AMEND AND RECOMMIT TO JUDICIARY","Date":"2026-05-15","Chamber":"ASSEMBLY"},
+  {"Text":"PRINT NUMBER 8863A","Date":"2026-05-15","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Sponsors":[
   {"ID":1508,"Name":"Brian Cunningham","Short":"CUNNINGHAM"},{"ID":1537,"Name":"Dana Levenberg","Short":"LEVENBERG"},
@@ -13,7 +15,8 @@
   {"ID":1576,"Name":"Diana Moreno","Short":"MORENO"},{"ID":1472,"Name":"Marcela Mitaynes","Short":"MITAYNES"}
  ],
  "Title":"Establishes a private right of action for deed theft",
- "Summary":"Establishes a private right of action for deed theft; provides that victims of deed theft may maintain an action against a deed thief or a bank or title insurance corporation that provides a loan or title insurance policy that assists in the commission of deed theft; authorizes victims of deed theft to recover treble damages and attorneys' fees; defines terms.",
+ "Summary":"Establishes a private right of action for deed theft; provides that victims of deed theft may maintain an action against a deed thief or a bank that provides a loan that assists in the commission of deed theft; authorizes victims of deed theft to recover actual damages, treble damages and attorneys' fees; defines terms.",
  "LawSection":"Real Property Actions and Proceedings Law","LawCode":"Add §891, RPAP L",
- "ActClause":"AN ACT to amend the real property actions and proceedings law, in relation to establishing a right of action for deed theft"
+ "ActClause":"AN ACT to amend the real property actions and proceedings law, in relation to establishing a right of action for deed theft",
+ "SameAsPrintNo":"S7721-2025"
 }

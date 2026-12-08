@@ -1,8 +1,7 @@
 {
- "PrintNo":"S1250","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-08T16:04:03.479605Z","Status":"IN_SENATE_COMM",
- "Committee":"Veterans, Homeland Security And Military Affairs",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Veterans, Homeland Security And Military Affairs"}],
+ "PrintNo":"S1250","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "Published":"2025-01-08T16:04:03.479605Z","Status":"IN_SENATE_COMM","Committee":"Higher Education",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-18","Committee":"Higher Education"}],
  "Actions":[
   {"Text":"REFERRED TO VETERANS, HOMELAND SECURITY AND MILITARY AFFAIRS","Date":"2025-01-08","Chamber":"SENATE"},
   {
@@ -13,13 +12,36 @@
   {
    "Text":"REFERRED TO VETERANS, HOMELAND SECURITY AND MILITARY AFFAIRS","Date":"2026-01-07","Chamber":"SENATE",
    "Version":"A"
+  },
+  {
+   "Text":"AMEND (T) AND RECOMMIT TO VETERANS, HOMELAND SECURITY AND MILITARY AFFAIRS","Date":"2026-02-02",
+   "Chamber":"SENATE","Version":"A"
+  },
+  {"Text":"PRINT NUMBER 1250B","Date":"2026-02-02","Chamber":"SENATE","Version":"B"},
+  {"Text":"REPORTED AND COMMITTED TO HIGHER EDUCATION","Date":"2026-05-18","Chamber":"SENATE","Version":"B"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"COMMITTEE","Date":"2026-05-18","Version":"B","Chamber":"SENATE",
+   "Committee":"Veterans, Homeland Security And Military Affairs",
+   "Votes":[
+    {"ID":384,"Name":"Joseph P. Addabbo Jr.","Short":"ADDABBO","Vote":"Aye"},
+    {"ID":1522,"Name":"Jake Ashby","Short":"ASHBY","Vote":"Aye"},
+    {"ID":1552,"Name":"April Baskin","Short":"BASKIN","Vote":"Aye"},
+    {"ID":1233,"Name":"Pete Harckham","Short":"HARCKHAM","Vote":"Aye"},
+    {"ID":1512,"Name":"Jessica Scarcella-Spanton","Short":"SCARCELLA-SPANTON","Vote":"Aye"},
+    {"ID":373,"Name":"José M. Serrano","Short":"SERRANO","Vote":"Aye"},
+    {"ID":1490,"Name":"Dan Stec","Short":"STEC","Vote":"Aye"},
+    {"ID":1493,"Name":"Alexis Weik","Short":"WEIK","Vote":"Aye"},
+    {"ID":432,"Name":"James Sanders Jr.","Short":"SANDERS","Vote":"Excused"}
+   ]
   }
  ],
  "Sponsors":[{"ID":384,"Name":"Joseph P. Addabbo Jr.","Short":"ADDABBO"}],
- "Title":"Relates to academic credit for veterans",
- "Summary":"Relates to academic credit for veterans with regard to credit for SUNY and CUNY college credits for courses that were part of the student veterans' military training; defines \"veteran\".",
+ "Title":"Enacts the \"military experience recognized for institutional transfer (MERIT) act\"",
+ "Summary":"Enacts the \"military experience recognized for institutional transfer (MERIT) act\"; grants academic credit for veterans with regard to SUNY and CUNY college credits for military learning, training, coursework and occupational experience.",
  "LawSection":"Education Law","LawCode":"Add §6355, Ed L",
- "ActClause":"AN ACT to amend the education law, in relation to academic credit for veterans",
+ "ActClause":"AN ACT to amend the education law, in relation to enacting the \"military experience recognized for institutional transfer (MERIT) act\"",
  "SameAsPrintNo":"A7739-2025",
  "PreviousVersions":["S6137-2013","S752-2015","S1837-2017","S2997-2019","S2280-2021","S9470-2023"]
 }

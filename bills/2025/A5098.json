@@ -1,10 +1,32 @@
 {
  "PrintNo":"A5098","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-02-12T11:13:43.56285Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Housing",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Housing"}],
+ "Status":"IN_ASSEMBLY_COMM","Committee":"Codes",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-20","Committee":"Codes"}],
  "Actions":[
   {"Text":"REFERRED TO HOUSING","Date":"2025-02-12","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO HOUSING","Date":"2026-01-07","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO HOUSING","Date":"2026-01-07","Chamber":"ASSEMBLY"},
+  {"Text":"REPORTED REFERRED TO CODES","Date":"2026-05-20","Chamber":"ASSEMBLY"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"Favorable refer to committee Codes","Date":"2026-05-20","Chamber":"ASSEMBLY","Committee":"HOUSING",
+   "Votes":[
+    {"ID":520,"Short":"ROSENTHAL","Vote":"Aye"},{"ID":469,"Short":"FITZPATRICK","Vote":"Aye"},
+    {"ID":1527,"Short":"NOVAKHOV","Vote":"Aye"},{"ID":659,"Short":"KIM","Vote":"Aye"},
+    {"ID":1461,"Short":"BROWN K","Vote":"Aye"},{"ID":896,"Short":"WALKER","Vote":"Aye"},
+    {"ID":0,"Short":"BROWN EA","Vote":"Aye"},{"ID":0,"Short":"BICHOTTE HERMEL","Vote":"Aye"},
+    {"ID":499,"Short":"BROOK-KRASNY","Vote":"Aye"},{"ID":655,"Short":"DAVILA","Vote":"Aye"},
+    {"ID":1528,"Short":"CHANG","Vote":"Aye"},{"ID":1243,"Short":"EICHENSTEIN","Vote":"Aye"},
+    {"ID":1556,"Short":"NORBER","Vote":"Aye"},{"ID":1570,"Short":"MOLITOR","Vote":"Aye"},
+    {"ID":1478,"Short":"BURDICK","Vote":"Aye"},{"ID":1488,"Short":"RIVERA","Vote":"Aye"},
+    {"ID":1476,"Short":"JACKSON","Vote":"Aye"},{"ID":1482,"Short":"KELLES","Vote":"Aye"},
+    {"ID":1503,"Short":"TAPIA","Vote":"Aye"},{"ID":1507,"Short":"LUCAS","Vote":"Aye"},
+    {"ID":0,"Short":"CHANDLER-WATERM","Vote":"Aye"},{"ID":1537,"Short":"LEVENBERG","Vote":"Aye"},
+    {"ID":1546,"Short":"DAIS","Vote":"Aye"},{"ID":1548,"Short":"TORRES","Vote":"Aye"},
+    {"ID":1534,"Short":"ZACCARO","Vote":"Aye"},{"ID":457,"Short":"COOK","Vote":"Excused"},
+    {"ID":1462,"Short":"MEEKS","Vote":"Excused"},{"ID":1257,"Short":"REYES","Vote":"Absent"}
+   ]
+  }
  ],
  "Sponsors":[
   {"ID":468,"Name":"Philip Ramos","Short":"RAMOS"},{"ID":534,"Name":"Michael Benedetto","Short":"BENEDETTO"},
@@ -23,7 +45,9 @@
   {"ID":1255,"Name":"Karen McMahon","Short":"MCMAHON"},{"ID":1464,"Name":"Jodi Giglio","Short":"GIGLIO"},
   {"ID":1567,"Name":"Patrick Chludzinski","Short":"CHLUDZINSKI"},{"ID":1481,"Name":"Joe Angelino","Short":"ANGELINO"},
   {"ID":675,"Name":"Phil Steck","Short":"STECK"},{"ID":1564,"Name":"Paula Kay","Short":"KAY"},
-  {"ID":669,"Name":"Nily Rozic","Short":"ROZIC"},{"ID":1238,"Name":"Joe DeStefano","Short":"DESTEFANO"}
+  {"ID":669,"Name":"Nily Rozic","Short":"ROZIC"},{"ID":1238,"Name":"Joe DeStefano","Short":"DESTEFANO"},
+  {"ID":1527,"Name":"Michael Novakhov","Short":"NOVAKHOV"},{"ID":499,"Name":"Alec Brook-Krasny","Short":"BROOK-KRASNY"},
+  {"ID":1548,"Name":"Emerita Torres","Short":"TORRES"}
  ],
  "Title":"Establishes the New York state first home savings program to authorize first time home buyers to establish savings accounts to buy their first home",
  "Summary":"Establishes the New York state first home savings program to authorize first time home buyers to establish savings accounts to buy their first home.",

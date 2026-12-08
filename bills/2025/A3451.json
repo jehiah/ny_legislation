@@ -1,11 +1,13 @@
 {
- "PrintNo":"A3451","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-27T11:46:22.726748Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Ways And Means",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-21","Committee":"Ways And Means"}],
+ "PrintNo":"A3451","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-01-27T11:46:22.726748Z","Status":"IN_ASSEMBLY_COMM","Committee":"Ways And Means",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-23","Committee":"Ways And Means"}],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2025-01-27","Chamber":"ASSEMBLY"},
   {"Text":"REFERRED TO LABOR","Date":"2026-01-07","Chamber":"ASSEMBLY"},
-  {"Text":"REPORTED REFERRED TO WAYS AND MEANS","Date":"2026-01-21","Chamber":"ASSEMBLY"}
+  {"Text":"REPORTED REFERRED TO WAYS AND MEANS","Date":"2026-01-21","Chamber":"ASSEMBLY"},
+  {"Text":"AMEND AND RECOMMIT TO WAYS AND MEANS","Date":"2026-01-23","Chamber":"ASSEMBLY"},
+  {"Text":"PRINT NUMBER 3451A","Date":"2026-01-23","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {
@@ -35,8 +37,8 @@
   {"ID":1473,"Name":"Stefani Zinerman","Short":"ZINERMAN"}
  ],
  "Title":"Relates to the establishment of a wage data clearinghouse",
- "Summary":"Relates to the establishment of a wage data clearinghouse.","LawSection":"Labor Law",
- "LawCode":"Add §45, Lab L",
+ "Summary":"Relates to the establishment of a wage data clearinghouse to evaluate the long-term effectiveness of workforce development and education programs in the state.",
+ "LawSection":"Labor Law","LawCode":"Add §45, Lab L",
  "ActClause":"AN ACT to amend the labor law, in relation to the establishment of a wage data clearinghouse",
- "PreviousVersions":["A9933-2015","A2164-2017","A1056-2019","A2542-2021","A359-2023"]
+ "SameAsPrintNo":"S9141-2025","PreviousVersions":["A9933-2015","A2164-2017","A1056-2019","A2542-2021","A359-2023"]
 }

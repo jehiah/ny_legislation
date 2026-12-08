@@ -1,9 +1,10 @@
 {
  "PrintNo":"S2001","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-14T14:52:32.620514Z","Status":"PASSED_SENATE",
+ "Published":"2025-01-14T14:52:32.620514Z","Status":"IN_ASSEMBLY_COMM","Committee":"Ways And Means",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-06-04","Committee":"Rules"},{"Type":"SENATE_FLOOR","Date":"2026-06-04"},
-  {"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-05","Committee":"Ways And Means"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CHILDREN AND FAMILIES","Date":"2025-01-14","Chamber":"SENATE"},
@@ -18,7 +19,8 @@
   {"Text":"COMMITTEE DISCHARGED AND COMMITTED TO RULES","Date":"2026-06-04","Chamber":"SENATE","Version":"A"},
   {"Text":"ORDERED TO THIRD READING CAL.1793","Date":"2026-06-04","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE","Version":"A"},
-  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"A"}
+  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"A"},
+  {"Text":"REFERRED TO WAYS AND MEANS","Date":"2026-06-05","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {

@@ -1,9 +1,9 @@
 {
  "PrintNo":"S5052","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-02-18T14:18:00.736742Z",
- "Status":"PASSED_SENATE",
+ "Status":"IN_ASSEMBLY_COMM","Committee":"Insurance",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Insurance"},{"Type":"SENATE_FLOOR","Date":"2026-02-05"},
-  {"Type":"PASSED_SENATE","Date":"2026-02-09"}
+  {"Type":"PASSED_SENATE","Date":"2026-02-09"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-09","Committee":"Insurance"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2025-02-18","Chamber":"SENATE"},
@@ -12,7 +12,8 @@
   {"Text":"2ND REPORT CAL.","Date":"2026-02-04","Chamber":"SENATE"},
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-02-05","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-02-09","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-02-09","Chamber":"SENATE"}
+  {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-02-09","Chamber":"SENATE"},
+  {"Text":"REFERRED TO INSURANCE","Date":"2026-02-09","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

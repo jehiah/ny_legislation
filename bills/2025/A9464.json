@@ -1,10 +1,11 @@
 {
  "PrintNo":"A9464","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-01-06T17:41:47.66552Z",
- "Status":"PASSED_SENATE",
+ "Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-21","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-21"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-01-29"},{"Type":"IN_SENATE_COMM","Date":"2026-01-29","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-02-04"},{"Type":"PASSED_SENATE","Date":"2026-02-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-02-04"},{"Type":"PASSED_SENATE","Date":"2026-02-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-02-13"},{"Type":"SIGNED_BY_GOV","Date":"2026-02-13"}
  ],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2026-01-06","Chamber":"ASSEMBLY"},
@@ -19,7 +20,9 @@
   {"Text":"SUBSTITUTED FOR S8833","Date":"2026-02-04","Chamber":"SENATE"},
   {"Text":"3RD READING CAL.156","Date":"2026-02-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-02-04","Chamber":"SENATE"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-02-04","Chamber":"SENATE"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-02-04","Chamber":"SENATE"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-02-13","Chamber":"ASSEMBLY"},
+  {"Text":"SIGNED CHAP.20","Date":"2026-02-13","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

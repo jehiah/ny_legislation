@@ -1,11 +1,11 @@
 {
  "PrintNo":"S4574","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-02-07T14:03:33.828537Z","Status":"ASSEMBLY_FLOOR",
+ "Published":"2025-02-07T14:03:33.828537Z","Status":"PASSED_ASSEMBLY",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Environmental Conservation"},
   {"Type":"SENATE_FLOOR","Date":"2026-01-27"},{"Type":"PASSED_SENATE","Date":"2026-02-10"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-10","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-02-24"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-02-24"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENVIRONMENTAL CONSERVATION","Date":"2025-02-07","Chamber":"SENATE"},
@@ -30,7 +30,9 @@
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-02-10","Chamber":"SENATE","Version":"B"},
   {"Text":"REFERRED TO WAYS AND MEANS","Date":"2026-02-10","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"SUBSTITUTED FOR A5832B","Date":"2026-02-24","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"ORDERED TO THIRD READING CAL.144","Date":"2026-02-24","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"ORDERED TO THIRD READING CAL.144","Date":"2026-02-24","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"PASSED ASSEMBLY","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

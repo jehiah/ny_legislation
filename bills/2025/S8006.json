@@ -1,16 +1,32 @@
 {
  "PrintNo":"S8006","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-05-15T12:36:43.757163Z","Status":"IN_SENATE_COMM","Committee":"Civil Service And Pensions",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-01-28","Committee":"Civil Service And Pensions"}],
+ "Published":"2025-05-15T12:36:43.757163Z","Status":"IN_SENATE_COMM","Committee":"Finance",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-18","Committee":"Finance"}],
  "Actions":[
   {"Text":"REFERRED TO CIVIL SERVICE AND PENSIONS","Date":"2025-05-15","Chamber":"SENATE"},
   {"Text":"REFERRED TO CIVIL SERVICE AND PENSIONS","Date":"2026-01-07","Chamber":"SENATE"},
   {"Text":"AMEND AND RECOMMIT TO CIVIL SERVICE AND PENSIONS","Date":"2026-01-28","Chamber":"SENATE"},
-  {"Text":"PRINT NUMBER 8006A","Date":"2026-01-28","Chamber":"SENATE","Version":"A"}
+  {"Text":"PRINT NUMBER 8006A","Date":"2026-01-28","Chamber":"SENATE","Version":"A"},
+  {"Text":"REPORTED AND COMMITTED TO FINANCE","Date":"2026-05-18","Chamber":"SENATE","Version":"A"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"COMMITTEE","Date":"2026-05-18","Version":"A","Chamber":"SENATE","Committee":"Civil Service And Pensions",
+   "Votes":[
+    {"ID":1574,"Name":"Erik Bottcher","Short":"BOTTCHER","Vote":"Aye"},
+    {"ID":1501,"Name":"Jeremy Cooney","Short":"COONEY","Vote":"Aye"},
+    {"ID":1230,"Name":"Robert Jackson","Short":"JACKSON","Vote":"Aye"},
+    {"ID":1492,"Name":"Mario Mattera","Short":"MATTERA","Vote":"Aye"},
+    {"ID":416,"Name":"Kevin S. Parker","Short":"PARKER","Vote":"Aye"},
+    {"ID":1512,"Name":"Jessica Scarcella-Spanton","Short":"SCARCELLA-SPANTON","Vote":"Aye"},
+    {"ID":1493,"Name":"Alexis Weik","Short":"WEIK","Vote":"Aye"}
+   ]
+  }
  ],
  "Sponsors":[{"ID":1230,"Name":"Robert Jackson","Short":"JACKSON"}],
  "Title":"Authorizes the county of Dutchess to offer an optional twenty-five year retirement plan to certain deputy sheriffs employed by such county",
  "Summary":"Authorizes the county of Dutchess to offer an optional twenty-five year retirement plan to certain deputy sheriffs employed by such county.",
  "LawSection":"Retirement",
- "ActClause":"AN ACT in relation to authorizing the county of Dutchess to offer an optional twenty-five year retirement plan to certain deputy sheriffs employed by such county"
+ "ActClause":"AN ACT in relation to authorizing the county of Dutchess to offer an optional twenty-five year retirement plan to certain deputy sheriffs employed by such county",
+ "SameAsPrintNo":"A10164-2025"
 }

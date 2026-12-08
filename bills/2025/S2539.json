@@ -1,10 +1,10 @@
 {
  "PrintNo":"S2539","Version":"C","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-21T14:27:55.191265Z","Status":"IN_ASSEMBLY_COMM","Committee":"Codes",
+ "Published":"2025-01-21T14:27:55.191265Z","Status":"ASSEMBLY_FLOOR",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-20","Committee":"Consumer Protection"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-04"},{"Type":"PASSED_SENATE","Date":"2026-05-12"},
-  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-12","Committee":"Codes"}
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-12","Committee":"Codes"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-01"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CONSUMER PROTECTION","Date":"2025-01-21","Chamber":"SENATE"},
@@ -18,7 +18,9 @@
   {"Text":"AMENDED ON THIRD READING 2539C","Date":"2026-05-04","Chamber":"SENATE","Version":"C"},
   {"Text":"PASSED SENATE","Date":"2026-05-12","Chamber":"SENATE","Version":"C"},
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-05-12","Chamber":"SENATE","Version":"C"},
-  {"Text":"REFERRED TO CODES","Date":"2026-05-12","Chamber":"ASSEMBLY","Version":"C"}
+  {"Text":"REFERRED TO CODES","Date":"2026-05-12","Chamber":"ASSEMBLY","Version":"C"},
+  {"Text":"SUBSTITUTED FOR A1558C","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"C"},
+  {"Text":"ORDERED TO THIRD READING RULES CAL.289","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"C"}
  ],
  "Votes":[
   {

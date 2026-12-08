@@ -1,11 +1,13 @@
 {
- "PrintNo":"S3053","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-01-23T11:27:29.642197Z",
- "Status":"IN_SENATE_COMM","Committee":"Transportation",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Transportation"}],
+ "PrintNo":"S3053","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "Published":"2025-01-23T11:27:29.642197Z","Status":"IN_SENATE_COMM","Committee":"Transportation",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-29","Committee":"Transportation"}],
  "Actions":[
   {"Text":"REFERRED TO TRANSPORTATION","Date":"2025-01-23","Chamber":"SENATE"},
   {"Text":"REFERRED TO FINANCE","Date":"2025-02-10","Chamber":"SENATE"},
-  {"Text":"REFERRED TO TRANSPORTATION","Date":"2026-01-07","Chamber":"SENATE"}
+  {"Text":"REFERRED TO TRANSPORTATION","Date":"2026-01-07","Chamber":"SENATE"},
+  {"Text":"AMEND (T) AND RECOMMIT TO TRANSPORTATION","Date":"2026-05-29","Chamber":"SENATE"},
+  {"Text":"PRINT NUMBER 3053A","Date":"2026-05-29","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {
@@ -33,9 +35,9 @@
   {"ID":1499,"Name":"Peter Oberacker","Short":"OBERACKER"},{"ID":1519,"Name":"Robert Rolison","Short":"ROLISON"},
   {"ID":1227,"Name":"Julia Salazar","Short":"SALAZAR"},{"ID":1232,"Name":"James Skoufis","Short":"SKOUFIS"}
  ],
- "Title":"Requires the installation of climb deterrent fencing on certain bridges",
- "Summary":"Requires the installation of climb deterrent fencing on all bridges under the jurisdiction of the New York State Bridge Authority.",
- "LawSection":"Transportation Law","LawCode":"Amd §14, Transp L; amd §530, Pub Auth L",
- "ActClause":"AN ACT to amend the transportation law and the public authorities law, in relation to requiring the installation of climb deterrent fencing on certain bridges",
+ "Title":"Directs the New York state bridge authority to provide a report outlining their efforts and progress on decreasing and deterring suicide attempts on authority bridges",
+ "Summary":"Directs the New York state bridge authority to provide a report by July 1, 2027, outlining their efforts and progress on decreasing and deterring suicide attempts on authority bridges.",
+ "LawSection":"Transportation Law",
+ "ActClause":"AN ACT in relation to directing the New York state bridge authority to provide a report outlining their efforts and progress on decreasing and deterring suicide attempts on authority bridges; and providing for the repeal of such provisions upon expiration thereof",
  "SameAsPrintNo":"A4821-2025","PreviousVersions":["S7310-2021","S2708-2023"]
 }

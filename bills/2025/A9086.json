@@ -1,8 +1,7 @@
 {
- "PrintNo":"A9086","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-09-12T12:01:09.811956Z","Status":"IN_ASSEMBLY_COMM",
- "Committee":"Corporations, Authorities And Commissions",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Corporations, Authorities And Commissions"}],
+ "PrintNo":"A9086","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-09-12T12:01:09.811956Z","Status":"IN_ASSEMBLY_COMM","Committee":"Energy",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-01","Committee":"Energy"}],
  "Actions":[
   {"Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2025-09-12","Chamber":"ASSEMBLY"},
   {"Text":"AMEND AND RECOMMIT TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2025-09-24","Chamber":"ASSEMBLY"},
@@ -11,19 +10,23 @@
    "Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2026-01-07","Chamber":"ASSEMBLY",
    "Version":"A"
   },
-  {"Text":"REFERENCE CHANGED TO ENERGY","Date":"2026-01-13","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"REFERENCE CHANGED TO ENERGY","Date":"2026-01-13","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"AMEND AND RECOMMIT TO ENERGY","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"PRINT NUMBER 9086B","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Sponsors":[
   {"ID":1482,"Name":"Anna Kelles","Short":"KELLES"},
   {"ID":1468,"Name":"Jessica Gonzalez-Rojas","Short":"GONZALEZ-ROJAS"},
   {"ID":1257,"Name":"Karines Reyes","Short":"REYES"},{"ID":1561,"Name":"Micah Lasher","Short":"LASHER"},
   {"ID":1535,"Name":"MaryJane Shimsky","Short":"SHIMSKY"},{"ID":1562,"Name":"Jordan Wright","Short":"WRIGHT"},
-  {"ID":1478,"Name":"Chris Burdick","Short":"BURDICK"},{"ID":1541,"Name":"Sarahana Shrestha","Short":"SHRESTHA"}
+  {"ID":1478,"Name":"Chris Burdick","Short":"BURDICK"},{"ID":1541,"Name":"Sarahana Shrestha","Short":"SHRESTHA"},
+  {"ID":1537,"Name":"Dana Levenberg","Short":"LEVENBERG"},{"ID":571,"Name":"Albert A. Stirpe","Short":"STIRPE"},
+  {"ID":1460,"Name":"Sarah Clark","Short":"CLARK"}
  ],
  "Title":"Relates to the regulation of energy consumption by data centers",
- "Summary":"Regulates energy consumption by data centers; requires annual disclosure reporting; prohibits incentives in fossil fuel power purchase agreements with utilities; directs the public service commission to establish a data center surcharge and discount plan.",
+ "Summary":"Regulates energy consumption by data centers; requires annual disclosure reporting; prohibits incentives in fossil fuel power purchase agreements with utilities.",
  "LawSection":"Public Service Law",
- "LawCode":"Add Art 12 §§240 - 243, §76-a, Pub Serv L; add §1854-e, Pub Auth L; add Art 19 §19-101, Energy L",
+ "LawCode":"Add Art 12 §§240 - 243, Pub Serv L; add §1854-e, Pub Auth L; add Art 19 §19-101, Energy L",
  "ActClause":"AN ACT to amend the public service law, the public authorities law and the energy law, in relation to regulation of energy consumption by data centers",
  "SameAsPrintNo":"S6394-2025","PreviousVersions":["S9960-2023"]
 }

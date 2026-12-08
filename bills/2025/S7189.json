@@ -1,11 +1,12 @@
 {
  "PrintNo":"S7189","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-04-03T12:34:18.98171Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-04-03T12:34:18.98171Z","Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-03-09","Committee":"Transportation"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-21"},{"Type":"PASSED_SENATE","Date":"2026-06-01"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-01","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-07-24"},{"Type":"SIGNED_BY_GOV","Date":"2026-07-31"}
  ],
  "Actions":[
   {"Text":"REFERRED TO TRANSPORTATION","Date":"2025-04-03","Chamber":"SENATE"},
@@ -30,7 +31,9 @@
   {"Text":"SUBSTITUTED FOR A8181C","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.401","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-07-24","Chamber":"SENATE","Version":"B"},
+  {"Text":"SIGNED CHAP.194","Date":"2026-07-31","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

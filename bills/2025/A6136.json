@@ -1,17 +1,35 @@
 {
- "PrintNo":"A6136","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-02-26T12:43:18.403124Z","Status":"IN_ASSEMBLY_COMM","Committee":"Correction",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-03-12","Committee":"Correction"}],
+ "PrintNo":"A6136","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-02-26T12:43:18.403124Z","Status":"IN_ASSEMBLY_COMM","Committee":"Ways And Means",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-03-27","Committee":"Ways And Means"}],
  "Actions":[
   {"Text":"REFERRED TO CORRECTION","Date":"2025-02-26","Chamber":"ASSEMBLY"},
   {"Text":"REFERRED TO CORRECTION","Date":"2026-01-07","Chamber":"ASSEMBLY"},
   {"Text":"AMEND (T) AND RECOMMIT TO CORRECTION","Date":"2026-03-12","Chamber":"ASSEMBLY"},
-  {"Text":"PRINT NUMBER 6136A","Date":"2026-03-12","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"PRINT NUMBER 6136A","Date":"2026-03-12","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"REPORTED REFERRED TO WAYS AND MEANS","Date":"2026-03-17","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"AMEND AND RECOMMIT TO WAYS AND MEANS","Date":"2026-03-27","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"PRINT NUMBER 6136B","Date":"2026-03-27","Chamber":"ASSEMBLY","Version":"B"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"Favorable refer to committee Ways and Means","Date":"2026-03-17","Chamber":"ASSEMBLY",
+   "Committee":"CORRECTION",
+   "Votes":[
+    {"ID":900,"Short":"DILAN","Vote":"Aye"},{"ID":500,"Short":"COLTON","Vote":"Aye"},
+    {"ID":1478,"Short":"BURDICK","Vote":"Aye"},{"ID":1482,"Short":"KELLES","Vote":"Aye"},
+    {"ID":1462,"Short":"MEEKS","Vote":"Aye"},{"ID":1537,"Short":"LEVENBERG","Vote":"Aye"},
+    {"ID":1557,"Short":"BURROUGHS","Vote":"Aye"},{"ID":1471,"Short":"GALLAGHER","Vote":"Aye"},
+    {"ID":1577,"Short":"POWERS","Vote":"Aye"},{"ID":1238,"Short":"DESTEFANO","Vote":"Nay"},
+    {"ID":1542,"Short":"BEEPHAN","Vote":"Nay"},{"ID":1484,"Short":"GALLAHAN","Vote":"Nay"},
+    {"ID":656,"Short":"DIPIETRO","Vote":"Excused"}
+   ]
+  }
  ],
  "Sponsors":[{"ID":1462,"Name":"Demond Meeks","Short":"MEEKS"},{"ID":1471,"Name":"Emily Gallagher","Short":"GALLAGHER"}],
  "Title":"Relates to the transfer of incarcerated individuals from a county jail to a state correctional institution",
- "Summary":"Relates to the transfer of incarcerated individuals from a county jail to a state correctional institution when such county jail becomes unfit for the confinement of incarcerated individuals due to extraordinary circumstances.",
+ "Summary":"Relates to the transfer of incarcerated individuals from a county jail to a state correctional institution when such county jail becomes unsafe for the confinement of incarcerated individuals due to extraordinary circumstances.",
  "LawSection":"Correction Law","LawCode":"Amd §504, Cor L",
  "ActClause":"AN ACT to amend the correction law, in relation to the transfer of incarcerated individuals from a county jail to a state correctional institution",
- "PreviousVersions":["A10126-2023"]
+ "SameAsPrintNo":"S2509-2025","PreviousVersions":["A10126-2023"]
 }

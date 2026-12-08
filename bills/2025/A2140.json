@@ -1,14 +1,35 @@
 {
  "PrintNo":"A2140","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-15T15:51:17.886793Z","Status":"IN_ASSEMBLY_COMM","Committee":"Health",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-06","Committee":"Health"}],
+ "Published":"2025-01-15T15:51:17.886793Z","Status":"IN_ASSEMBLY_COMM","Committee":"Codes",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-27","Committee":"Codes"}],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-01-15","Chamber":"ASSEMBLY"},
   {"Text":"REFERRED TO HEALTH","Date":"2026-01-07","Chamber":"ASSEMBLY"},
   {"Text":"AMEND (T) AND RECOMMIT TO HEALTH","Date":"2026-02-13","Chamber":"ASSEMBLY"},
   {"Text":"PRINT NUMBER 2140A","Date":"2026-02-13","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"AMEND AND RECOMMIT TO HEALTH","Date":"2026-05-06","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"PRINT NUMBER 2140B","Date":"2026-05-06","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"PRINT NUMBER 2140B","Date":"2026-05-06","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"REPORTED REFERRED TO CODES","Date":"2026-05-27","Chamber":"ASSEMBLY","Version":"B"}
+ ],
+ "Votes":[
+  {
+   "VoteType":"Favorable refer to committee Codes","Date":"2026-05-27","Chamber":"ASSEMBLY","Committee":"HEALTH",
+   "Votes":[
+    {"ID":540,"Short":"PAULIN","Vote":"Aye"},{"ID":533,"Short":"DINOWITZ","Vote":"Aye"},
+    {"ID":520,"Short":"ROSENTHAL","Vote":"Aye"},{"ID":488,"Short":"HEVESI","Vote":"Aye"},
+    {"ID":675,"Short":"STECK","Vote":"Aye"},{"ID":610,"Short":"BRAUNSTEIN","Vote":"Aye"},
+    {"ID":0,"Short":"BICHOTTE HERMEL","Vote":"Aye"},{"ID":1258,"Short":"SAYEGH","Vote":"Aye"},
+    {"ID":662,"Short":"MCDONALD","Vote":"Aye"},{"ID":1257,"Short":"REYES","Vote":"Aye"},
+    {"ID":1468,"Short":"GONZALEZ-ROJAS","Vote":"Aye"},{"ID":1470,"Short":"RAJKUMAR","Vote":"Aye"},
+    {"ID":1474,"Short":"FORREST","Vote":"Aye"},{"ID":1482,"Short":"KELLES","Vote":"Aye"},
+    {"ID":1507,"Short":"LUCAS","Vote":"Aye"},{"ID":1486,"Short":"LUNSFORD","Vote":"Aye"},
+    {"ID":1242,"Short":"CRUZ","Vote":"Aye"},{"ID":1485,"Short":"JENSEN","Vote":"Nay"},
+    {"ID":1465,"Short":"GANDOLFO","Vote":"Nay"},{"ID":1511,"Short":"BLUMENCRANZ","Vote":"Nay"},
+    {"ID":1536,"Short":"SLATER","Vote":"Nay"},{"ID":1567,"Short":"CHLUDZINSKI","Vote":"Nay"},
+    {"ID":1556,"Short":"NORBER","Vote":"Nay"},{"ID":1466,"Short":"DURSO","Vote":"Nay"},
+    {"ID":1544,"Short":"GRAY","Vote":"Excused"},{"ID":1462,"Short":"MEEKS","Vote":"Excused"}
+   ]
+  }
  ],
  "Sponsors":[
   {"ID":1476,"Name":"Chantel Jackson","Short":"JACKSON"},{"ID":1561,"Name":"Micah Lasher","Short":"LASHER"},
@@ -38,7 +59,10 @@
   {"ID":1508,"Name":"Brian Cunningham","Short":"CUNNINGHAM"},{"ID":1541,"Name":"Sarahana Shrestha","Short":"SHRESTHA"},
   {"ID":1576,"Name":"Diana Moreno","Short":"MORENO"},{"ID":1460,"Name":"Sarah Clark","Short":"CLARK"},
   {"ID":1555,"Name":"Kwani O'Pharrow","Short":"O'PHARROW"},{"ID":1459,"Name":"Khaleel Anderson","Short":"ANDERSON"},
-  {"ID":662,"Name":"John T. McDonald III","Short":"MCDONALD"},{"ID":571,"Name":"Albert A. Stirpe","Short":"STIRPE"}
+  {"ID":662,"Name":"John T. McDonald III","Short":"MCDONALD"},{"ID":571,"Name":"Albert A. Stirpe","Short":"STIRPE"},
+  {"ID":1553,"Name":"Tommy Schiavoni","Short":"SCHIAVONI"},{"ID":1472,"Name":"Marcela Mitaynes","Short":"MITAYNES"},
+  {"ID":906,"Name":"Rebecca Seawright","Short":"SEAWRIGHT"},{"ID":659,"Name":"Ron Kim","Short":"KIM"},
+  {"ID":670,"Name":"Angelo Santabarbara","Short":"SANTABARBARA"}
  ],
  "Title":"Relates to fair pricing for low-complexity, routine medical care",
  "Summary":"Relates to fair pricing for low-complexity, routine medical care to more closely align payment rates across ambulatory settings for selected services that are safe and appropriate to provide in all settings.",

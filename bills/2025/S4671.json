@@ -1,10 +1,12 @@
 {
- "PrintNo":"S4671","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-02-11T11:11:48.767638Z",
- "Status":"IN_SENATE_COMM","Committee":"Finance",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Finance"}],
+ "PrintNo":"S4671","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "Published":"2025-02-11T11:11:48.767638Z","Status":"IN_SENATE_COMM","Committee":"Finance",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-01-16","Committee":"Finance"}],
  "Actions":[
   {"Text":"REFERRED TO FINANCE","Date":"2025-02-11","Chamber":"SENATE"},
-  {"Text":"REFERRED TO FINANCE","Date":"2026-01-07","Chamber":"SENATE"}
+  {"Text":"REFERRED TO FINANCE","Date":"2026-01-07","Chamber":"SENATE"},
+  {"Text":"AMEND AND RECOMMIT TO FINANCE","Date":"2026-01-16","Chamber":"SENATE"},
+  {"Text":"PRINT NUMBER 4671A","Date":"2026-01-16","Chamber":"SENATE","Version":"A"}
  ],
  "Sponsors":[
   {"ID":1230,"Name":"Robert Jackson","Short":"JACKSON"},{"ID":1501,"Name":"Jeremy Cooney","Short":"COONEY"},
@@ -14,5 +16,5 @@
  "Summary":"Authorizes the New York state energy research and development authority to develop, implement, administer and operate a temporary middle income home energy assistance program; suspends certain taxes on home heating fuels; makes an appropriation therefor.",
  "LawSection":"Appropriations","LawCode":"Amd §1854, Pub Auth L; amd §1115, Tax L",
  "ActClause":"AN ACT to amend the public authorities law, in relation to authorizing the New York state energy research and development authority to develop a temporary middle income home energy assistance program; to amend the tax law, in relation to suspending sales and use taxes on home heating fuels; making an appropriation therefor and providing for the repeal of such provisions upon expiration thereof",
- "PreviousVersions":["S9574-2021","S3136-2023"]
+ "SameAsPrintNo":"A9661-2025","PreviousVersions":["S9574-2021","S3136-2023"]
 }

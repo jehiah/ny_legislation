@@ -9,6 +9,19 @@
   {"Text":"PRINT NUMBER 6301A","Date":"2026-02-04","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"REPORTED REFERRED TO WAYS AND MEANS","Date":"2026-02-10","Chamber":"ASSEMBLY","Version":"A"}
  ],
+ "Votes":[
+  {
+   "VoteType":"Favorable refer to committee Ways and Means","Date":"2026-02-10","Chamber":"ASSEMBLY",
+   "Committee":"SCIENCE AND TECHNOLOGY",
+   "Votes":[
+    {"ID":665,"Short":"OTIS","Vote":"Aye"},{"ID":1118,"Short":"VANEL","Vote":"Aye"},
+    {"ID":1254,"Short":"BURKE","Vote":"Aye"},{"ID":1487,"Short":"CONRAD","Vote":"Aye"},
+    {"ID":1531,"Short":"BORES","Vote":"Aye"},{"ID":1558,"Short":"HOOKS","Vote":"Aye"},
+    {"ID":1511,"Short":"BLUMENCRANZ","Vote":"Nay"},{"ID":1466,"Short":"DURSO","Vote":"Excused"},
+    {"ID":1505,"Short":"GIBBS","Vote":"Excused"}
+   ]
+  }
+ ],
  "Sponsors":[{"ID":665,"Name":"Steven Otis","Short":"OTIS"},{"ID":1487,"Name":"William Conrad","Short":"CONRAD"}],
  "Title":"Enacts the Critical Infrastructure Standards and Procedures Act",
  "Summary":"Enacts the \"critical infrastructure standards and procedures (CRISP) act\"; requires the office of information technology, along with the division of homeland security and emergency services and the department of financial services to identify critical infrastructure, both public and private, that could be comprised by cyber-attacks.",

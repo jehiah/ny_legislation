@@ -1,10 +1,12 @@
 {
- "PrintNo":"A5255","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-02-12T12:27:54.984542Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Insurance",
- "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Insurance"}],
+ "PrintNo":"A5255","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
+ "Published":"2025-02-12T12:27:54.984542Z","Status":"IN_ASSEMBLY_COMM","Committee":"Insurance",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-06","Committee":"Insurance"}],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2025-02-12","Chamber":"ASSEMBLY"},
-  {"Text":"REFERRED TO INSURANCE","Date":"2026-01-07","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO INSURANCE","Date":"2026-01-07","Chamber":"ASSEMBLY"},
+  {"Text":"AMEND AND RECOMMIT TO INSURANCE","Date":"2026-05-06","Chamber":"ASSEMBLY"},
+  {"Text":"PRINT NUMBER 5255A","Date":"2026-05-06","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Sponsors":[
   {"ID":1257,"Name":"Karines Reyes","Short":"REYES"},{"ID":576,"Name":"Donna Lupardo","Short":"LUPARDO"},
@@ -15,8 +17,8 @@
   {"ID":655,"Name":"Maritza Davila","Short":"DAVILA"}
  ],
  "Title":"Provides for coverage for the treatment of asthma",
- "Summary":"Relates to coverage for the treatment of asthma.","LawSection":"Social Services Law",
- "LawCode":"Amd §365-a, Soc Serv L; amd §§3216 & 3221, Ins L",
+ "Summary":"Expands coverage for the treatment of asthma to include a second rescue and maintenance inhaler, along with any medically necessary devices for children under nineteen years of age.",
+ "LawSection":"Social Services Law","LawCode":"Amd §365-a, Soc Serv L; amd §§3216, 3221 & 4303, Ins L",
  "ActClause":"AN ACT to amend the social services law and the insurance law, in relation to coverage for the treatment of asthma",
- "PreviousVersions":["A10086-2019","A2451-2021","A9826-2023"]
+ "SameAsPrintNo":"S3100-2025","PreviousVersions":["A10086-2019","A2451-2021","A9826-2023"]
 }

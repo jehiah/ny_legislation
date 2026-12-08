@@ -1,8 +1,8 @@
 {
- "PrintNo":"S3046","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "PrintNo":"S3046","Version":"C","Session":2025,"Chamber":"SENATE","BillType":"Senate",
  "Published":"2025-01-23T10:24:11.275252Z","Status":"IN_SENATE_COMM",
  "Committee":"Investigations And Government Operations",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-20","Committee":"Investigations And Government Operations"}],
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-26","Committee":"Investigations And Government Operations"}],
  "Actions":[
   {"Text":"REFERRED TO CONSUMER PROTECTION","Date":"2025-01-23","Chamber":"SENATE"},
   {"Text":"AMEND (T) AND RECOMMIT TO CONSUMER PROTECTION","Date":"2025-05-13","Chamber":"SENATE"},
@@ -13,7 +13,12 @@
   {
    "Text":"REPORTED AND COMMITTED TO INVESTIGATIONS AND GOVERNMENT OPERATIONS","Date":"2026-05-20","Chamber":"SENATE",
    "Version":"B"
-  }
+  },
+  {
+   "Text":"AMEND AND RECOMMIT TO INVESTIGATIONS AND GOVERNMENT OPERATIONS","Date":"2026-05-26","Chamber":"SENATE",
+   "Version":"B"
+  },
+  {"Text":"PRINT NUMBER 3046C","Date":"2026-05-26","Chamber":"SENATE","Version":"C"}
  ],
  "Votes":[
   {
@@ -41,5 +46,5 @@
  "Summary":"Prohibits the use of adhesive-based rodent traps in state-owned or state-leased buildings.",
  "LawSection":"Public Buildings Law","LawCode":"Add §148, Pub Bldg L",
  "ActClause":"AN ACT to amend the public buildings law, in relation to prohibiting the use of adhesive-based rodent traps in state-owned or state-leased buildings",
- "PreviousVersions":["S9553-2021","S6314-2023"]
+ "SameAsPrintNo":"A10189-2025","PreviousVersions":["S9553-2021","S6314-2023"]
 }

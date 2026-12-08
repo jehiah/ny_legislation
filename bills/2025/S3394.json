@@ -1,9 +1,10 @@
 {
  "PrintNo":"S3394","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-27T12:49:00.362159Z","Status":"IN_ASSEMBLY_COMM","Committee":"Judiciary",
+ "Published":"2025-01-27T12:49:00.362159Z","Status":"PASSED_ASSEMBLY",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Judiciary"},{"Type":"SENATE_FLOOR","Date":"2026-02-09"},
-  {"Type":"PASSED_SENATE","Date":"2026-02-11"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-11","Committee":"Judiciary"}
+  {"Type":"PASSED_SENATE","Date":"2026-02-11"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-11","Committee":"Judiciary"},
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"}
  ],
  "Actions":[
   {"Text":"REFERRED TO JUDICIARY","Date":"2025-01-27","Chamber":"SENATE"},
@@ -22,7 +23,11 @@
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-02-09","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-02-11","Chamber":"SENATE","Version":"A"},
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-02-11","Chamber":"SENATE","Version":"A"},
-  {"Text":"REFERRED TO JUDICIARY","Date":"2026-02-11","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"REFERRED TO JUDICIARY","Date":"2026-02-11","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"SUBSTITUTED FOR A3226A","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"ORDERED TO THIRD READING RULES CAL.473","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"PASSED ASSEMBLY","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {
@@ -222,7 +227,8 @@
   {"ID":1227,"Name":"Julia Salazar","Short":"SALAZAR"},
   {"ID":1512,"Name":"Jessica Scarcella-Spanton","Short":"SCARCELLA-SPANTON"},
   {"ID":1142,"Name":"Luis R. Sepúlveda","Short":"SEPULVEDA"},{"ID":1232,"Name":"James Skoufis","Short":"SKOUFIS"},
-  {"ID":400,"Name":"Toby Ann Stavisky","Short":"STAVISKY"},{"ID":1515,"Name":"Lea Webb","Short":"WEBB"}
+  {"ID":400,"Name":"Toby Ann Stavisky","Short":"STAVISKY"},{"ID":1572,"Name":"Sam Sutton","Short":"SUTTON"},
+  {"ID":1515,"Name":"Lea Webb","Short":"WEBB"}
  ],
  "Title":"Enacts the ceasing repeated and extremely egregious predatory (CREEP) behavior act",
  "Summary":"Enacts the \"ceasing repeated and extremely egregious predatory (CREEP) behavior act\"; provides for the issuance of anti-stalking orders.",

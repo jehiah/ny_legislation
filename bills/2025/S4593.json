@@ -1,12 +1,14 @@
 {
  "PrintNo":"S4593","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-02-10T09:54:12.550117Z",
- "Status":"IN_SENATE_COMM","Committee":"Rules",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-06-04","Committee":"Rules"}],
+ "Status":"SENATE_FLOOR",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-06-04","Committee":"Rules"},{"Type":"SENATE_FLOOR","Date":"2026-06-04"}],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2025-02-10","Chamber":"SENATE"},
   {"Text":"REFERRED TO LABOR","Date":"2026-01-07","Chamber":"SENATE"},
   {"Text":"REPORTED AND COMMITTED TO FINANCE","Date":"2026-02-11","Chamber":"SENATE"},
-  {"Text":"COMMITTEE DISCHARGED AND COMMITTED TO RULES","Date":"2026-06-04","Chamber":"SENATE"}
+  {"Text":"COMMITTEE DISCHARGED AND COMMITTED TO RULES","Date":"2026-06-04","Chamber":"SENATE"},
+  {"Text":"ORDERED TO THIRD READING CAL.1707","Date":"2026-06-04","Chamber":"SENATE"},
+  {"Text":"SUBSTITUTED BY A38","Date":"2026-06-04","Chamber":"SENATE"}
  ],
  "Votes":[
   {

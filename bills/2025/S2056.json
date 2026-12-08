@@ -1,13 +1,15 @@
 {
- "PrintNo":"S2056","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "PrintNo":"S2056","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
  "Published":"2025-01-15T10:04:24.70085Z","Status":"IN_SENATE_COMM","Committee":"Higher Education",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-04-21","Committee":"Higher Education"}],
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-06-01","Committee":"Higher Education"}],
  "Actions":[
   {"Text":"REFERRED TO ELECTIONS","Date":"2025-01-15","Chamber":"SENATE"},
   {"Text":"AMEND AND RECOMMIT TO ELECTIONS","Date":"2025-06-09","Chamber":"SENATE"},
   {"Text":"PRINT NUMBER 2056A","Date":"2025-06-09","Chamber":"SENATE","Version":"A"},
   {"Text":"REFERRED TO ELECTIONS","Date":"2026-01-07","Chamber":"SENATE","Version":"A"},
-  {"Text":"REPORTED AND COMMITTED TO HIGHER EDUCATION","Date":"2026-04-21","Chamber":"SENATE","Version":"A"}
+  {"Text":"REPORTED AND COMMITTED TO HIGHER EDUCATION","Date":"2026-04-21","Chamber":"SENATE","Version":"A"},
+  {"Text":"AMEND AND RECOMMIT TO HIGHER EDUCATION","Date":"2026-06-01","Chamber":"SENATE","Version":"A"},
+  {"Text":"PRINT NUMBER 2056B","Date":"2026-06-01","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {
@@ -33,5 +35,5 @@
  "Summary":"Enacts the \"student voter empowerment act\"; requires each institution of higher education to designate a staff member to act as a student voting coordinator; requires such coordinator to develop and implement a student voting action plan to increase student voter registration and voting and democratic participation among students.",
  "LawSection":"Election Law","LawCode":"Amd §§5-211 & 17-208, El L",
  "ActClause":"AN ACT to amend the election law, in relation to enacting the \"student voter empowerment act\"",
- "PreviousVersions":["S9676-2023"]
+ "SameAsPrintNo":"A3954-2025","PreviousVersions":["S9676-2023"]
 }

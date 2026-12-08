@@ -1,9 +1,9 @@
 {
  "PrintNo":"A2565","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-17T13:04:37.524726Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-17T13:04:37.524726Z","Status":"IN_SENATE_COMM","Committee":"Codes",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-01-17","Committee":"Codes"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-28"},
-  {"Type":"PASSED_ASSEMBLY","Date":"2026-05-12"}
+  {"Type":"PASSED_ASSEMBLY","Date":"2026-05-12"},{"Type":"IN_SENATE_COMM","Date":"2026-05-12","Committee":"Codes"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CODES","Date":"2025-01-17","Chamber":"ASSEMBLY"},
@@ -17,7 +17,8 @@
   {"Text":"ORDERED TO THIRD READING CAL.92","Date":"2026-01-07","Chamber":"ASSEMBLY"},
   {"Text":"AMENDED ON THIRD READING 2565A","Date":"2026-01-28","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-12","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"DELIVERED TO SENATE","Date":"2026-05-12","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"DELIVERED TO SENATE","Date":"2026-05-12","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"REFERRED TO CODES","Date":"2026-05-12","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {
@@ -51,6 +52,22 @@
     {"ID":1481,"Short":"ANGELINO","Vote":"Nay"},{"ID":1570,"Short":"MOLITOR","Vote":"Nay"},
     {"ID":484,"Short":"WEPRIN","Vote":"Excused"},{"ID":488,"Short":"HEVESI","Vote":"Excused"}
    ]
+  },
+  {
+   "VoteType":"","Date":"2026-05-12","Chamber":"ASSEMBLY","Committee":"CODES",
+   "Votes":[
+    {"ID":533,"Short":"DINOWITZ","Vote":"Aye"},{"ID":457,"Short":"COOK","Vote":"Aye"},
+    {"ID":474,"Short":"LAVINE","Vote":"Aye"},{"ID":906,"Short":"SEAWRIGHT","Vote":"Aye"},
+    {"ID":520,"Short":"ROSENTHAL","Vote":"Aye"},{"ID":896,"Short":"WALKER","Vote":"Aye"},
+    {"ID":1118,"Short":"VANEL","Vote":"Aye"},{"ID":1242,"Short":"CRUZ","Vote":"Aye"},
+    {"ID":1144,"Short":"EPSTEIN","Vote":"Aye"},{"ID":1531,"Short":"BORES","Vote":"Aye"},
+    {"ID":1257,"Short":"REYES","Vote":"Aye"},{"ID":1508,"Short":"CUNNINGHAM","Vote":"Aye"},
+    {"ID":1565,"Short":"ROMERO","Vote":"Aye"},{"ID":1533,"Short":"ALVAREZ","Vote":"Aye"},
+    {"ID":1135,"Short":"MORINELLO","Vote":"Nay"},{"ID":1245,"Short":"REILLY","Vote":"Nay"},
+    {"ID":1150,"Short":"MIKULIN","Vote":"Nay"},{"ID":1475,"Short":"TANNOUSIS","Vote":"Nay"},
+    {"ID":1481,"Short":"ANGELINO","Vote":"Nay"},{"ID":1570,"Short":"MOLITOR","Vote":"Nay"},
+    {"ID":484,"Short":"WEPRIN","Vote":"Excused"},{"ID":488,"Short":"HEVESI","Vote":"Excused"}
+   ]
   }
  ],
  "Sponsors":[
@@ -71,5 +88,5 @@
  "Summary":"Creates the New York electronic communications privacy act; requires government agents and agencies to obtain a search warrant for physical or electronic access to electronic device information.",
  "LawSection":"Criminal Procedure Law","LawCode":"Add Art 695 §§695.05 - 695.25, CP L",
  "ActClause":"AN ACT to amend the criminal procedure law, in relation to establishing the New York electronic communications privacy act (\"NYECPA\")",
- "PreviousVersions":["A9235-2015","A1895-2017","A2620-2019","A5045-2021","A1880-2023"]
+ "SameAsPrintNo":"S1531-2025","PreviousVersions":["A9235-2015","A1895-2017","A2620-2019","A5045-2021","A1880-2023"]
 }
