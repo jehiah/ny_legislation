@@ -1,10 +1,11 @@
 {
  "PrintNo":"A9111","Version":"C","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-09-26T10:29:21.208053Z","Status":"PASSED_SENATE",
+ "Published":"2025-09-26T10:29:21.208053Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-11","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-14"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-28"},{"Type":"IN_SENATE_COMM","Date":"2026-05-28","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-05-28"},{"Type":"PASSED_SENATE","Date":"2026-05-28"}
+  {"Type":"SENATE_FLOOR","Date":"2026-05-28"},{"Type":"PASSED_SENATE","Date":"2026-05-28"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2025-09-26","Chamber":"ASSEMBLY"},
@@ -25,7 +26,8 @@
   {"Text":"SUBSTITUTED FOR S8512C","Date":"2026-05-28","Chamber":"SENATE","Version":"C"},
   {"Text":"3RD READING CAL.698","Date":"2026-05-28","Chamber":"SENATE","Version":"C"},
   {"Text":"PASSED SENATE","Date":"2026-05-28","Chamber":"SENATE","Version":"C"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-28","Chamber":"SENATE","Version":"C"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-28","Chamber":"SENATE","Version":"C"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"C"}
  ],
  "Votes":[
   {

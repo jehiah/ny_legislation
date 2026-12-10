@@ -1,10 +1,11 @@
 {
  "PrintNo":"A5079","Version":"E","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-02-12T11:10:25.148321Z","Status":"PASSED_SENATE",
+ "Published":"2025-02-12T11:10:25.148321Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-02","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"},{"Type":"IN_SENATE_COMM","Date":"2026-06-02","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ECONOMIC DEVELOPMENT","Date":"2025-02-12","Chamber":"ASSEMBLY"},
@@ -30,7 +31,8 @@
   {"Text":"SUBSTITUTED FOR S194D","Date":"2026-06-04","Chamber":"SENATE","Version":"E"},
   {"Text":"3RD READING CAL.181","Date":"2026-06-04","Chamber":"SENATE","Version":"E"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE","Version":"E"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"E"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"E"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"E"}
  ],
  "Votes":[
   {

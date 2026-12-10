@@ -1,11 +1,12 @@
 {
  "PrintNo":"S5069","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2025-02-18T14:36:56.416173Z",
- "Status":"PASSED_ASSEMBLY",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Aging"},{"Type":"SENATE_FLOOR","Date":"2026-03-12"},
   {"Type":"PASSED_SENATE","Date":"2026-05-06"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-06","Committee":"Real Property Taxation"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO AGING","Date":"2025-02-18","Chamber":"SENATE"},
@@ -23,7 +24,8 @@
   {"Text":"SUBSTITUTED FOR A11350","Date":"2026-06-01","Chamber":"ASSEMBLY"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.326","Date":"2026-06-01","Chamber":"ASSEMBLY"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-01","Chamber":"ASSEMBLY"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-01","Chamber":"ASSEMBLY"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-01","Chamber":"ASSEMBLY"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE"}
  ],
  "Votes":[
   {

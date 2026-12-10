@@ -1,11 +1,12 @@
 {
  "PrintNo":"A8470","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-05-16T12:03:02.316206Z","Status":"PASSED_SENATE",
+ "Published":"2025-05-16T12:03:02.316206Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-10","Committee":"Corporations, Authorities And Commissions"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-04-23"},{"Type":"PASSED_ASSEMBLY","Date":"2026-04-27"},
   {"Type":"IN_SENATE_COMM","Date":"2026-04-27","Committee":"Transportation"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_SENATE","Date":"2026-06-02"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_SENATE","Date":"2026-06-02"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CORPORATIONS, AUTHORITIES AND COMMISSIONS","Date":"2025-05-16","Chamber":"ASSEMBLY"},
@@ -25,7 +26,8 @@
   {"Text":"SUBSTITUTED FOR S8439B","Date":"2026-06-02","Chamber":"SENATE","Version":"B"},
   {"Text":"3RD READING CAL.1546","Date":"2026-06-02","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-06-02","Chamber":"SENATE","Version":"B"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-02","Chamber":"SENATE","Version":"B"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-02","Chamber":"SENATE","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

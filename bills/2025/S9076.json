@@ -1,11 +1,12 @@
 {
  "PrintNo":"S9076","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2026-01-29T10:24:10.97047Z",
- "Status":"PASSED_ASSEMBLY",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-29","Committee":"Women's Issues"},
   {"Type":"SENATE_FLOOR","Date":"2026-03-30"},{"Type":"PASSED_SENATE","Date":"2026-05-05"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-05","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-29"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-29"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-29"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-29"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO WOMEN'S ISSUES","Date":"2026-01-29","Chamber":"SENATE"},
@@ -18,7 +19,8 @@
   {"Text":"SUBSTITUTED FOR A10356","Date":"2026-05-29","Chamber":"ASSEMBLY"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.273","Date":"2026-05-29","Chamber":"ASSEMBLY"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-29","Chamber":"ASSEMBLY"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-05-29","Chamber":"ASSEMBLY"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-05-29","Chamber":"ASSEMBLY"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE"}
  ],
  "Votes":[
   {

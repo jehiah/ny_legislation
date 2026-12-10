@@ -1,10 +1,11 @@
 {
  "PrintNo":"A6561","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-03-06T14:46:09.704154Z","Status":"PASSED_SENATE",
+ "Published":"2025-03-06T14:46:09.704154Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-20","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-12"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-06"},{"Type":"IN_SENATE_COMM","Date":"2026-05-06","Committee":"Insurance"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2025-03-06","Chamber":"ASSEMBLY"},
@@ -22,7 +23,8 @@
   {"Text":"SUBSTITUTED FOR S6551A","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
   {"Text":"3RD READING CAL.1362","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE","Version":"B"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

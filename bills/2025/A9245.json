@@ -1,10 +1,11 @@
 {
  "PrintNo":"A9245","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-11-07T13:12:29.837307Z","Status":"PASSED_SENATE",
+ "Published":"2025-11-07T13:12:29.837307Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-03","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"},{"Type":"IN_SENATE_COMM","Date":"2026-06-03","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_SENATE","Date":"2026-06-03"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-11-07","Chamber":"ASSEMBLY"},
@@ -22,7 +23,8 @@
   {"Text":"SUBSTITUTED FOR S8587A","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"3RD READING CAL.1381","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {

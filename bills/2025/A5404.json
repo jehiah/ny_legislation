@@ -1,10 +1,11 @@
 {
  "PrintNo":"A5404","Version":"C","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-02-13T15:46:13.73874Z","Status":"PASSED_SENATE",
+ "Published":"2025-02-13T15:46:13.73874Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-03","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"},{"Type":"IN_SENATE_COMM","Date":"2026-06-04","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2025-02-13","Chamber":"ASSEMBLY"},
@@ -26,7 +27,8 @@
   {"Text":"SUBSTITUTED FOR S1335C","Date":"2026-06-04","Chamber":"SENATE","Version":"C"},
   {"Text":"3RD READING CAL.1701","Date":"2026-06-04","Chamber":"SENATE","Version":"C"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE","Version":"C"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"C"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"C"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"C"}
  ],
  "Votes":[
   {
@@ -212,7 +214,8 @@
   {"ID":1459,"Name":"Khaleel Anderson","Short":"ANDERSON"},{"ID":1486,"Name":"Jen Lunsford","Short":"LUNSFORD"},
   {"ID":1508,"Name":"Brian Cunningham","Short":"CUNNINGHAM"},{"ID":1259,"Name":"Jonathan Jacobson","Short":"JACOBSON"},
   {"ID":1122,"Name":"Robert C. Carroll","Short":"CARROLL R"},{"ID":1525,"Name":"Steven Raga","Short":"RAGA"},
-  {"ID":469,"Name":"Michael J. Fitzpatrick","Short":"FITZPATRICK"},{"ID":1530,"Name":"Grace Lee","Short":"LEE"}
+  {"ID":469,"Name":"Michael J. Fitzpatrick","Short":"FITZPATRICK"},{"ID":1530,"Name":"Grace Lee","Short":"LEE"},
+  {"ID":571,"Name":"Albert A. Stirpe","Short":"STIRPE"}
  ],
  "Title":"Relates to the municipal sustainable energy loan program",
  "Summary":"Relates to the municipal sustainable energy loan program regarding qualifying water improvements, qualifying resiliency improvements and, in a city with a population of one million or more, the use of low carbon intensity building components.",

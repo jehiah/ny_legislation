@@ -1,11 +1,12 @@
 {
  "PrintNo":"S3974","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-31T09:34:21.602143Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-31T09:34:21.602143Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Crime Victims, Crime And Correction"},
   {"Type":"SENATE_FLOOR","Date":"2026-02-24"},{"Type":"PASSED_SENATE","Date":"2026-04-22"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-22","Committee":"Correction"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-28"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-28"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-28"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-28"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CRIME VICTIMS, CRIME AND CORRECTION","Date":"2025-01-31","Chamber":"SENATE"},
@@ -28,7 +29,8 @@
   {"Text":"SUBSTITUTED FOR A206A","Date":"2026-05-28","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"ORDERED TO THIRD READING CAL.261","Date":"2026-05-28","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-28","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-05-28","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-05-28","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {

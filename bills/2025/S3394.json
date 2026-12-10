@@ -1,10 +1,11 @@
 {
  "PrintNo":"S3394","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-27T12:49:00.362159Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-27T12:49:00.362159Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Judiciary"},{"Type":"SENATE_FLOOR","Date":"2026-02-09"},
   {"Type":"PASSED_SENATE","Date":"2026-02-11"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-11","Committee":"Judiciary"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO JUDICIARY","Date":"2025-01-27","Chamber":"SENATE"},
@@ -27,7 +28,8 @@
   {"Text":"SUBSTITUTED FOR A3226A","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.473","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {

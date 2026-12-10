@@ -1,10 +1,11 @@
 {
  "PrintNo":"A65","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2024-12-20T09:43:56.57381Z","Status":"PASSED_SENATE",
+ "Published":"2024-12-20T09:43:56.57381Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-20","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-03-24"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-04-28"},{"Type":"IN_SENATE_COMM","Date":"2026-04-28","Committee":"Finance"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CHILDREN AND FAMILIES","Date":"2025-01-08","Chamber":"ASSEMBLY"},
@@ -27,7 +28,8 @@
   {"Text":"SUBSTITUTED FOR S9498","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
   {"Text":"3RD READING CAL.1407","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"B"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

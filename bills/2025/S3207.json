@@ -1,11 +1,12 @@
 {
  "PrintNo":"S3207","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-24T10:40:09.55584Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-24T10:40:09.55584Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Health"},{"Type":"SENATE_FLOOR","Date":"2026-05-19"},
   {"Type":"PASSED_SENATE","Date":"2026-05-28"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-28","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-01-24","Chamber":"SENATE"},
@@ -35,7 +36,8 @@
   {"Text":"SUBSTITUTED FOR A8634B","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.404","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-03","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

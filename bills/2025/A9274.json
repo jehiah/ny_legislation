@@ -1,11 +1,11 @@
 {
  "PrintNo":"A9274","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-11-21T11:55:13.991543Z","Status":"PASSED_SENATE",
+ "Published":"2025-11-21T11:55:13.991543Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-03-24","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-13"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-18"},
   {"Type":"IN_SENATE_COMM","Date":"2026-06-03","Committee":"Rules"},{"Type":"SENATE_FLOOR","Date":"2026-06-03"},
-  {"Type":"PASSED_SENATE","Date":"2026-06-03"}
+  {"Type":"PASSED_SENATE","Date":"2026-06-03"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CONSUMER AFFAIRS AND PROTECTION","Date":"2025-11-21","Chamber":"ASSEMBLY"},
@@ -26,7 +26,8 @@
   {"Text":"SUBSTITUTED FOR S8580A","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"3RD READING CAL.1380","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {

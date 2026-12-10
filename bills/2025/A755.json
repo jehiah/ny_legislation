@@ -1,10 +1,11 @@
 {
  "PrintNo":"A755","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-06T15:56:58.362094Z","Status":"PASSED_SENATE",
+ "Published":"2025-01-06T15:56:58.362094Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-27","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-03-09"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-04-28"},{"Type":"IN_SENATE_COMM","Date":"2026-04-28","Committee":"Health"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-01-08","Chamber":"ASSEMBLY"},
@@ -23,7 +24,8 @@
   {"Text":"SUBSTITUTED FOR S5056B","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
   {"Text":"3RD READING CAL.558","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE","Version":"B"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

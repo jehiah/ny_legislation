@@ -1,11 +1,12 @@
 {
  "PrintNo":"S9276","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2026-02-23T15:11:48.861507Z",
- "Status":"PASSED_ASSEMBLY",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-05-28","Committee":"Rules"},{"Type":"SENATE_FLOOR","Date":"2026-05-28"},
   {"Type":"PASSED_SENATE","Date":"2026-06-01"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-01","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CIVIL SERVICE AND PENSIONS","Date":"2026-02-23","Chamber":"SENATE"},
@@ -18,7 +19,8 @@
   {"Text":"SUBSTITUTED FOR A10355","Date":"2026-06-02","Chamber":"ASSEMBLY"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.361","Date":"2026-06-02","Chamber":"ASSEMBLY"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-02","Chamber":"ASSEMBLY"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-02","Chamber":"ASSEMBLY"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-02","Chamber":"ASSEMBLY"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE"}
  ],
  "Votes":[
   {

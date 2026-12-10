@@ -1,10 +1,11 @@
 {
  "PrintNo":"A79","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2024-12-20T09:51:31.366019Z",
- "Status":"PASSED_SENATE",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-01","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-01"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"},{"Type":"IN_SENATE_COMM","Date":"2026-06-01","Committee":"Rules"},
-  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"}
+  {"Type":"SENATE_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_SENATE","Date":"2026-06-01"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CITIES","Date":"2025-01-08","Chamber":"ASSEMBLY"},
@@ -22,7 +23,8 @@
   {"Text":"3RD READING CAL.1509","Date":"2026-06-01","Chamber":"SENATE"},
   {"Text":"HOME RULE REQUEST","Date":"2026-06-01","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-01","Chamber":"SENATE"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-01","Chamber":"SENATE"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

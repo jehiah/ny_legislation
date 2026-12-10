@@ -1,11 +1,12 @@
 {
  "PrintNo":"S4042","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-31T11:09:03.543178Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-01-31T11:09:03.543178Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-03-31","Committee":"Finance"},{"Type":"SENATE_FLOOR","Date":"2026-05-21"},
   {"Type":"PASSED_SENATE","Date":"2026-06-01"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-01","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-02"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO DISABILITIES","Date":"2025-01-31","Chamber":"SENATE"},
@@ -36,7 +37,8 @@
   {"Text":"SUBSTITUTED FOR A6219B","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"ORDERED TO THIRD READING RULES CAL.341","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-02","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

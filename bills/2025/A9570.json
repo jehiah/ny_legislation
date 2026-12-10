@@ -1,11 +1,12 @@
 {
  "PrintNo":"A9570","Version":"C","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2026-01-15T17:02:01.24703Z","Status":"PASSED_SENATE",
+ "Published":"2026-01-15T17:02:01.24703Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-04-21","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-04"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-13"},
   {"Type":"IN_SENATE_COMM","Date":"2026-05-13","Committee":"Local Government"},
-  {"Type":"SENATE_FLOOR","Date":"2026-05-14"},{"Type":"PASSED_SENATE","Date":"2026-05-14"}
+  {"Type":"SENATE_FLOOR","Date":"2026-05-14"},{"Type":"PASSED_SENATE","Date":"2026-05-14"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO REAL PROPERTY TAXATION","Date":"2026-01-15","Chamber":"ASSEMBLY"},
@@ -23,7 +24,8 @@
   {"Text":"SUBSTITUTED FOR S8527B","Date":"2026-05-14","Chamber":"SENATE","Version":"C"},
   {"Text":"3RD READING CAL.763","Date":"2026-05-14","Chamber":"SENATE","Version":"C"},
   {"Text":"PASSED SENATE","Date":"2026-05-14","Chamber":"SENATE","Version":"C"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-14","Chamber":"SENATE","Version":"C"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-14","Chamber":"SENATE","Version":"C"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"C"}
  ],
  "Votes":[
   {

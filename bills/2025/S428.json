@@ -1,11 +1,12 @@
 {
  "PrintNo":"S428","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2024-12-31T11:27:10.027886Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2024-12-31T11:27:10.027886Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-27","Committee":"Finance"},{"Type":"SENATE_FLOOR","Date":"2026-05-04"},
   {"Type":"PASSED_SENATE","Date":"2026-05-05"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-05","Committee":"Ways And Means"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-19"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-19"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-19"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-19"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2025-01-08","Chamber":"SENATE"},
@@ -32,7 +33,8 @@
   {"Text":"SUBSTITUTED FOR A5207A","Date":"2026-05-19","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"ORDERED TO THIRD READING CAL.137","Date":"2026-05-19","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-19","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-05-19","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-05-19","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {

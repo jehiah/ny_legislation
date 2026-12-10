@@ -1,11 +1,12 @@
 {
  "PrintNo":"A3126","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-23T14:02:11.590773Z","Status":"PASSED_SENATE",
+ "Published":"2025-01-23T14:02:11.590773Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-28","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-02-26"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-30"},
   {"Type":"IN_SENATE_COMM","Date":"2026-03-30","Committee":"Housing, Construction And Community Development"},
-  {"Type":"SENATE_FLOOR","Date":"2026-04-22"},{"Type":"PASSED_SENATE","Date":"2026-04-22"}
+  {"Type":"SENATE_FLOOR","Date":"2026-04-22"},{"Type":"PASSED_SENATE","Date":"2026-04-22"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO GOVERNMENTAL OPERATIONS","Date":"2025-01-23","Chamber":"ASSEMBLY"},
@@ -27,7 +28,8 @@
   {"Text":"SUBSTITUTED FOR S6368B","Date":"2026-04-22","Chamber":"SENATE","Version":"B"},
   {"Text":"3RD READING CAL.236","Date":"2026-04-22","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-04-22","Chamber":"SENATE","Version":"B"},
-  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-04-22","Chamber":"SENATE","Version":"B"}
+  {"Text":"RETURNED TO ASSEMBLY","Date":"2026-04-22","Chamber":"SENATE","Version":"B"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

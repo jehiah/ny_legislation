@@ -1,10 +1,11 @@
 {
  "PrintNo":"S9269","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2026-02-20T09:31:19.953735Z",
- "Status":"IN_ASSEMBLY_COMM","Committee":"Codes",
+ "Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-02-20","Committee":"Internet And Technology"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-27"},{"Type":"PASSED_SENATE","Date":"2026-06-03"},
-  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-03","Committee":"Codes"}
+  {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-03","Committee":"Codes"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-04"},
+  {"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INTERNET AND TECHNOLOGY","Date":"2026-02-20","Chamber":"SENATE"},
@@ -13,7 +14,12 @@
   {"Text":"ADVANCED TO THIRD READING","Date":"2026-05-27","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-03","Chamber":"SENATE"},
   {"Text":"DELIVERED TO ASSEMBLY","Date":"2026-06-03","Chamber":"SENATE"},
-  {"Text":"REFERRED TO CODES","Date":"2026-06-03","Chamber":"ASSEMBLY"}
+  {"Text":"REFERRED TO CODES","Date":"2026-06-03","Chamber":"ASSEMBLY"},
+  {"Text":"SUBSTITUTED FOR A10357","Date":"2026-06-04","Chamber":"ASSEMBLY"},
+  {"Text":"ORDERED TO THIRD READING RULES CAL.239","Date":"2026-06-04","Chamber":"ASSEMBLY"},
+  {"Text":"PASSED ASSEMBLY","Date":"2026-06-04","Chamber":"ASSEMBLY"},
+  {"Text":"RETURNED TO SENATE","Date":"2026-06-04","Chamber":"ASSEMBLY"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE"}
  ],
  "Votes":[
   {

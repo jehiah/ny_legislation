@@ -1,10 +1,11 @@
 {
  "PrintNo":"S4424","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-02-04T15:58:42.710595Z","Status":"PASSED_ASSEMBLY",
+ "Published":"2025-02-04T15:58:42.710595Z","Status":"DELIVERED_TO_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-07","Committee":"Labor"},{"Type":"SENATE_FLOOR","Date":"2026-02-03"},
   {"Type":"PASSED_SENATE","Date":"2026-02-25"},{"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-25","Committee":"Codes"},
-  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-13"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-13"}
+  {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-13"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-13"},
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
  ],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2025-02-04","Chamber":"SENATE"},
@@ -27,7 +28,8 @@
   {"Text":"SUBSTITUTED FOR A5411A","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"ORDERED TO THIRD READING CAL.246","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"},
-  {"Text":"RETURNED TO SENATE","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"RETURNED TO SENATE","Date":"2026-05-13","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {
