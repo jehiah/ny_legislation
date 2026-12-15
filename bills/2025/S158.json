@@ -1,11 +1,13 @@
 {
- "PrintNo":"S158","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2024-12-19T12:42:49.329995Z",
- "Status":"IN_SENATE_COMM","Committee":"Crime Victims, Crime And Correction",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-05-18","Committee":"Crime Victims, Crime And Correction"}],
+ "PrintNo":"S158","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "Published":"2024-12-19T12:42:49.329995Z","Status":"IN_SENATE_COMM","Committee":"Crime Victims, Crime And Correction",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-12-14","Committee":"Crime Victims, Crime And Correction"}],
  "Actions":[
   {"Text":"REFERRED TO CODES","Date":"2025-01-08","Chamber":"SENATE"},
   {"Text":"REFERRED TO CODES","Date":"2026-01-07","Chamber":"SENATE"},
-  {"Text":"REPORTED AND COMMITTED TO CRIME VICTIMS, CRIME AND CORRECTION","Date":"2026-05-18","Chamber":"SENATE"}
+  {"Text":"REPORTED AND COMMITTED TO CRIME VICTIMS, CRIME AND CORRECTION","Date":"2026-05-18","Chamber":"SENATE"},
+  {"Text":"AMEND AND RECOMMIT TO CRIME VICTIMS, CRIME AND CORRECTION","Date":"2026-12-14","Chamber":"SENATE"},
+  {"Text":"PRINT NUMBER 158A","Date":"2026-12-14","Chamber":"SENATE","Version":"A"}
  ],
  "Votes":[
   {
@@ -49,5 +51,5 @@
  "Summary":"Authorizes certain persons confined in institutions operated by the department of corrections and community supervision to apply for a sentence reduction.",
  "LawSection":"Criminal Procedure Law","LawCode":"Add §440.45, CP L",
  "ActClause":"AN ACT to amend the criminal procedure law, in relation to authorizing certain persons confined in institutions operated by the department of corrections and community supervision to apply for a sentence reduction",
- "SameAsPrintNo":"A1283-2025","PreviousVersions":["S7872-2021","S321-2023"]
+ "PreviousVersions":["S7872-2021","S321-2023"]
 }

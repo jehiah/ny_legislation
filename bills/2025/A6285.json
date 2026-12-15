@@ -1,12 +1,12 @@
 {
  "PrintNo":"A6285","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-03-03T16:38:21.070475Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-03-03","Committee":"Energy"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-07"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-24"},
   {"Type":"IN_SENATE_COMM","Date":"2026-03-24","Committee":"Energy And Telecommunications"},
   {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2025-03-03","Chamber":"ASSEMBLY"},
@@ -25,7 +25,9 @@
   {"Text":"3RD READING CAL.1353","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.50","Date":"2026-12-14","Chamber":"ASSEMBLY"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

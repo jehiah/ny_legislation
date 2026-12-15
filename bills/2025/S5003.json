@@ -1,12 +1,12 @@
 {
  "PrintNo":"S5003","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-02-14T16:25:58.409482Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-02-14T16:25:58.409482Z","Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-09","Committee":"Transportation"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-12"},{"Type":"PASSED_SENATE","Date":"2026-05-28"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-28","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-01"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-01"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"SIGNED_BY_GOV","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO TRANSPORTATION","Date":"2025-02-14","Chamber":"SENATE"},
@@ -40,7 +40,9 @@
   {"Text":"ORDERED TO THIRD READING RULES CAL.292","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"RETURNED TO SENATE","Date":"2026-06-01","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"B"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"B"},
+  {"Text":"SIGNED CHAP.462","Date":"2026-12-14","Chamber":"SENATE","Version":"B"},
+  {"Text":"APPROVAL MEMO.24","Date":"2026-12-14","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

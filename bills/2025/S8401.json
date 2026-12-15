@@ -1,12 +1,12 @@
 {
  "PrintNo":"S8401","Version":"B","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-06-09T16:48:42.125238Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-06-09T16:48:42.125238Z","Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-03-17","Committee":"Higher Education"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-27"},{"Type":"PASSED_SENATE","Date":"2026-06-02"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-02","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_ASSEMBLY","Date":"2026-06-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"SIGNED_BY_GOV","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO RULES","Date":"2025-06-09","Chamber":"SENATE"},
@@ -24,7 +24,8 @@
   {"Text":"ORDERED TO THIRD READING RULES CAL.510","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"B"},
   {"Text":"RETURNED TO SENATE","Date":"2026-06-04","Chamber":"ASSEMBLY","Version":"B"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"B"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"SENATE","Version":"B"},
+  {"Text":"SIGNED CHAP.469","Date":"2026-12-14","Chamber":"SENATE","Version":"B"}
  ],
  "Votes":[
   {

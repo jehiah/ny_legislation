@@ -1,11 +1,12 @@
 {
  "PrintNo":"A10703","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-03-20T15:51:42.044393Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-03-20","Committee":"Agriculture"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-04-02"},{"Type":"PASSED_ASSEMBLY","Date":"2026-04-20"},
   {"Type":"IN_SENATE_COMM","Date":"2026-04-20","Committee":"Agriculture"},{"Type":"SENATE_FLOOR","Date":"2026-05-13"},
-  {"Type":"PASSED_SENATE","Date":"2026-05-13"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"PASSED_SENATE","Date":"2026-05-13"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},
+  {"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO AGRICULTURE","Date":"2026-03-20","Chamber":"ASSEMBLY"},
@@ -18,7 +19,9 @@
   {"Text":"3RD READING CAL.995","Date":"2026-05-13","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-05-13","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-13","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.68","Date":"2026-12-14","Chamber":"ASSEMBLY"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

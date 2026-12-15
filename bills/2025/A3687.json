@@ -1,11 +1,11 @@
 {
  "PrintNo":"A3687","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-30T10:43:38.236035Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-01-30T10:43:38.236035Z","Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-20","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-07"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-19"},{"Type":"IN_SENATE_COMM","Date":"2026-05-19","Committee":"Insurance"},
   {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2025-01-30","Chamber":"ASSEMBLY"},
@@ -30,7 +30,9 @@
   {"Text":"3RD READING CAL.885","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE","Version":"B"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"VETOED MEMO.43","Date":"2026-12-14","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {

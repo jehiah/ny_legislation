@@ -1,12 +1,12 @@
 {
  "PrintNo":"A9001","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-08-13T10:14:50.204402Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-10","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-04-23"},{"Type":"PASSED_ASSEMBLY","Date":"2026-04-27"},
   {"Type":"IN_SENATE_COMM","Date":"2026-04-27","Committee":"Alcoholism And Substance Use Disorders"},
   {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ALCOHOLISM AND DRUG ABUSE","Date":"2025-08-13","Chamber":"ASSEMBLY"},
@@ -21,7 +21,9 @@
   {"Text":"3RD READING CAL.1742","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.59","Date":"2026-12-14","Chamber":"ASSEMBLY"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

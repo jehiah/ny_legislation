@@ -1,12 +1,12 @@
 {
  "PrintNo":"A4127","Version":"A","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-01-31T14:19:53.327385Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-01-31T14:19:53.327385Z","Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-20","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-07"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-02-05"},
   {"Type":"IN_SENATE_COMM","Date":"2026-02-05","Committee":"Energy And Telecommunications"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-06"},{"Type":"PASSED_SENATE","Date":"2026-05-06"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO ENERGY","Date":"2025-01-31","Chamber":"ASSEMBLY"},
@@ -29,7 +29,9 @@
   {"Text":"3RD READING CAL.453","Date":"2026-05-06","Chamber":"SENATE","Version":"A"},
   {"Text":"PASSED SENATE","Date":"2026-05-06","Chamber":"SENATE","Version":"A"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-06","Chamber":"SENATE","Version":"A"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"A"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"VETOED MEMO.45","Date":"2026-12-14","Chamber":"ASSEMBLY","Version":"A"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY","Version":"A"}
  ],
  "Votes":[
   {

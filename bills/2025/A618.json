@@ -1,11 +1,11 @@
 {
  "PrintNo":"A618","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-01-06T14:23:18.384652Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Labor"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-22"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-01-27"},{"Type":"IN_SENATE_COMM","Date":"2026-01-27","Committee":"Labor"},
   {"Type":"SENATE_FLOOR","Date":"2026-02-04"},{"Type":"PASSED_SENATE","Date":"2026-02-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"VETOED","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO LABOR","Date":"2025-01-08","Chamber":"ASSEMBLY"},
@@ -19,7 +19,9 @@
   {"Text":"3RD READING CAL.130","Date":"2026-02-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-02-04","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-02-04","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.31","Date":"2026-12-14","Chamber":"ASSEMBLY"},
+  {"Text":"TABLED","Date":"2026-12-14","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

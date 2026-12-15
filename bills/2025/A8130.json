@@ -1,11 +1,12 @@
 {
  "PrintNo":"A8130","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2025-05-01T10:49:05.29528Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-01-07","Committee":"Agriculture"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-01-22"},{"Type":"PASSED_ASSEMBLY","Date":"2026-01-27"},
   {"Type":"IN_SENATE_COMM","Date":"2026-01-27","Committee":"Agriculture"},{"Type":"SENATE_FLOOR","Date":"2026-05-12"},
-  {"Type":"PASSED_SENATE","Date":"2026-05-12"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"PASSED_SENATE","Date":"2026-05-12"},{"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},
+  {"Type":"SIGNED_BY_GOV","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO AGRICULTURE","Date":"2025-05-01","Chamber":"ASSEMBLY"},
@@ -19,7 +20,8 @@
   {"Text":"3RD READING CAL.788","Date":"2026-05-12","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-05-12","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-12","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY"},
+  {"Text":"SIGNED CHAP.436","Date":"2026-12-14","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

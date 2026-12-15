@@ -1,12 +1,12 @@
 {
  "PrintNo":"A7627","Version":"B","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly",
- "Published":"2025-04-01T14:45:18.754141Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-04-01T14:45:18.754141Z","Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2025-05-19","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-01-12"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-05"},
   {"Type":"IN_SENATE_COMM","Date":"2026-03-05","Committee":"Veterans, Homeland Security And Military Affairs"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-28"},{"Type":"PASSED_SENATE","Date":"2026-05-28"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-04"},{"Type":"SIGNED_BY_GOV","Date":"2026-12-14"}
  ],
  "Actions":[
   {"Text":"REFERRED TO VETERANS' AFFAIRS","Date":"2025-04-01","Chamber":"ASSEMBLY"},
@@ -36,7 +36,8 @@
   {"Text":"3RD READING CAL.1162","Date":"2026-05-28","Chamber":"SENATE","Version":"B"},
   {"Text":"PASSED SENATE","Date":"2026-05-28","Chamber":"SENATE","Version":"B"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-28","Chamber":"SENATE","Version":"B"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"B"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-04","Chamber":"ASSEMBLY","Version":"B"},
+  {"Text":"SIGNED CHAP.433","Date":"2026-12-14","Chamber":"ASSEMBLY","Version":"B"}
  ],
  "Votes":[
   {
