@@ -1,8 +1,12 @@
 {
- "PrintNo":"S10722","Session":2025,"Chamber":"SENATE","BillType":"Senate","Published":"2026-10-16T09:11:05.45878Z",
- "Status":"IN_SENATE_COMM","Committee":"Rules",
- "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-10-16","Committee":"Rules"}],
- "Actions":[{"Text":"REFERRED TO RULES","Date":"2026-10-16","Chamber":"SENATE"}],
+ "PrintNo":"S10722","Version":"A","Session":2025,"Chamber":"SENATE","BillType":"Senate",
+ "Published":"2026-10-16T09:11:05.45878Z","Status":"IN_SENATE_COMM","Committee":"Rules",
+ "Milestones":[{"Type":"IN_SENATE_COMM","Date":"2026-12-18","Committee":"Rules"}],
+ "Actions":[
+  {"Text":"REFERRED TO RULES","Date":"2026-10-16","Chamber":"SENATE"},
+  {"Text":"AMEND AND RECOMMIT TO RULES","Date":"2026-12-18","Chamber":"SENATE"},
+  {"Text":"PRINT NUMBER 10722A","Date":"2026-12-18","Chamber":"SENATE","Version":"A"}
+ ],
  "Sponsors":[{"ID":1497,"Name":"Michelle Hinchey","Short":"HINCHEY"},{"ID":1571,"Name":"Patricia Fahy","Short":"FAHY"}],
  "Title":"Prohibits healthcare non-compete agreements and certain restrictive covenants",
  "Summary":"Prohibits healthcare non-compete agreements and certain restrictive covenants; authorizes covered healthcare workers to bring a civil action in a court of competent jurisdiction against any employer or persons alleged to have violated such prohibition.",
