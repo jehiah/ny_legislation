@@ -1,12 +1,12 @@
 {
  "PrintNo":"S2280","Version":"C","Session":2025,"Chamber":"SENATE","BillType":"Senate",
- "Published":"2025-01-16T10:42:12.855164Z","Status":"DELIVERED_TO_GOV",
+ "Published":"2025-01-16T10:42:12.855164Z","Status":"SIGNED_BY_GOV",
  "Milestones":[
   {"Type":"IN_SENATE_COMM","Date":"2026-01-14","Committee":"Crime Victims, Crime And Correction"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-04"},{"Type":"PASSED_SENATE","Date":"2026-05-07"},
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-07","Committee":"Ways And Means"},
   {"Type":"ASSEMBLY_FLOOR","Date":"2026-05-29"},{"Type":"PASSED_ASSEMBLY","Date":"2026-05-29"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"},{"Type":"SIGNED_BY_GOV","Date":"2026-12-19"}
  ],
  "Actions":[
   {"Text":"REFERRED TO CRIME VICTIMS, CRIME AND CORRECTION","Date":"2025-01-16","Chamber":"SENATE"},
@@ -42,7 +42,9 @@
   {"Text":"ORDERED TO THIRD READING RULES CAL.261","Date":"2026-05-29","Chamber":"ASSEMBLY","Version":"C"},
   {"Text":"PASSED ASSEMBLY","Date":"2026-05-29","Chamber":"ASSEMBLY","Version":"C"},
   {"Text":"RETURNED TO SENATE","Date":"2026-05-29","Chamber":"ASSEMBLY","Version":"C"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"C"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"SENATE","Version":"C"},
+  {"Text":"SIGNED CHAP.560","Date":"2026-12-19","Chamber":"SENATE","Version":"C"},
+  {"Text":"APPROVAL MEMO.89","Date":"2026-12-19","Chamber":"SENATE","Version":"C"}
  ],
  "Votes":[
   {

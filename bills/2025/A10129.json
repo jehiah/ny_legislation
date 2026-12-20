@@ -1,12 +1,12 @@
 {
  "PrintNo":"A10129","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-02-02T15:52:51.457083Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-02-02","Committee":"Judiciary"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-03-05"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-03-09"},
   {"Type":"IN_SENATE_COMM","Date":"2026-03-09","Committee":"Investigations And Government Operations"},
   {"Type":"SENATE_FLOOR","Date":"2026-05-12"},{"Type":"PASSED_SENATE","Date":"2026-05-12"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"},{"Type":"VETOED","Date":"2026-12-19"}
  ],
  "Actions":[
   {"Text":"REFERRED TO JUDICIARY","Date":"2026-02-02","Chamber":"ASSEMBLY"},
@@ -19,7 +19,8 @@
   {"Text":"3RD READING CAL.718","Date":"2026-05-12","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-05-12","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-05-12","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.111","Date":"2026-12-19","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

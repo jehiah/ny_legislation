@@ -1,11 +1,11 @@
 {
  "PrintNo":"A10576","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-03-13T16:16:28.125624Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-06-03","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-06-03"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-06-03"},{"Type":"IN_SENATE_COMM","Date":"2026-06-03","Committee":"Rules"},
   {"Type":"SENATE_FLOOR","Date":"2026-06-04"},{"Type":"PASSED_SENATE","Date":"2026-06-04"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"},{"Type":"VETOED","Date":"2026-12-19"}
  ],
  "Actions":[
   {"Text":"REFERRED TO HEALTH","Date":"2026-03-13","Chamber":"ASSEMBLY"},
@@ -21,7 +21,8 @@
   {"Text":"3RD READING CAL.1735","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-04","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-04","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.115","Date":"2026-12-19","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {

@@ -1,11 +1,11 @@
 {
  "PrintNo":"A11164","Session":2025,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-04-29T17:08:41.682773Z",
- "Status":"DELIVERED_TO_GOV",
+ "Status":"VETOED",
  "Milestones":[
   {"Type":"IN_ASSEMBLY_COMM","Date":"2026-05-20","Committee":"Rules"},{"Type":"ASSEMBLY_FLOOR","Date":"2026-05-21"},
   {"Type":"PASSED_ASSEMBLY","Date":"2026-05-28"},{"Type":"IN_SENATE_COMM","Date":"2026-05-28","Committee":"Insurance"},
   {"Type":"SENATE_FLOOR","Date":"2026-06-02"},{"Type":"PASSED_SENATE","Date":"2026-06-02"},
-  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"}
+  {"Type":"DELIVERED_TO_GOV","Date":"2026-12-08"},{"Type":"VETOED","Date":"2026-12-19"}
  ],
  "Actions":[
   {"Text":"REFERRED TO INSURANCE","Date":"2026-04-29","Chamber":"ASSEMBLY"},
@@ -20,7 +20,8 @@
   {"Text":"3RD READING CAL.1129","Date":"2026-06-02","Chamber":"SENATE"},
   {"Text":"PASSED SENATE","Date":"2026-06-02","Chamber":"SENATE"},
   {"Text":"RETURNED TO ASSEMBLY","Date":"2026-06-02","Chamber":"SENATE"},
-  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"}
+  {"Text":"DELIVERED TO GOVERNOR","Date":"2026-12-08","Chamber":"ASSEMBLY"},
+  {"Text":"VETOED MEMO.117","Date":"2026-12-19","Chamber":"ASSEMBLY"}
  ],
  "Votes":[
   {
