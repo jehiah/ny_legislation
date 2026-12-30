@@ -1,6 +1,17 @@
 {
  "PrintNo":"A275","Session":2027,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-12-29T15:19:24.4347Z",
- "Sponsors":[{"ID":533,"Name":"Jeffrey Dinowitz","Short":"DINOWITZ"}],
+ "Status":"IN_ASSEMBLY_COMM","Committee":"Banks",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2027-01-06","Committee":"Banks"}],
+ "Actions":[{"Text":"REFERRED TO BANKS","Date":"2027-01-06","Chamber":"ASSEMBLY"}],
+ "Sponsors":[
+  {"ID":533,"Name":"Jeffrey Dinowitz","Short":"DINOWITZ"},{"ID":1478,"Name":"Chris Burdick","Short":"BURDICK"},
+  {"ID":906,"Name":"Rebecca Seawright","Short":"SEAWRIGHT"},{"ID":1141,"Name":"Al Taylor","Short":"TAYLOR"},
+  {"ID":500,"Name":"William Colton","Short":"COLTON"},{"ID":1503,"Name":"Yudelka Tapia","Short":"TAPIA"},
+  {"ID":1562,"Name":"Jordan Wright","Short":"WRIGHT"},{"ID":1558,"Name":"Larinda Hooks","Short":"HOOKS"}
+ ],
+ "Title":"Relates to prohibiting the inclusion of a confession of judgment in a contract or agreement for a financial product or service",
  "Summary":"Prohibits the inclusion of a confession of judgment in a contract or agreement for a financial product or service.",
+ "LawSection":"General Business Law","LawCode":"Add §394-bb, Gen Bus L",
+ "ActClause":"AN ACT to amend the general business law, in relation to prohibiting the inclusion of a confession of judgment in a contract or agreement for a financial product or service",
  "PreviousVersions":["A3636-2019","A2443-2021","A7196-2023","A4327-2025"]
 }

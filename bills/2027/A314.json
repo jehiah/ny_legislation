@@ -1,6 +1,19 @@
 {
  "PrintNo":"A314","Session":2027,"Chamber":"ASSEMBLY","BillType":"Assembly","Published":"2026-12-29T15:36:53.235687Z",
- "Sponsors":[{"ID":1148,"Name":"Doug Smith","Short":"SMITH"}],
+ "Status":"IN_ASSEMBLY_COMM","Committee":"Banks",
+ "Milestones":[{"Type":"IN_ASSEMBLY_COMM","Date":"2027-01-06","Committee":"Banks"}],
+ "Actions":[{"Text":"REFERRED TO BANKS","Date":"2027-01-06","Chamber":"ASSEMBLY"}],
+ "Sponsors":[
+  {"ID":1148,"Name":"Doug Smith","Short":"SMITH"},{"ID":1594,"Name":"DawnMarie Kuhn","Short":"KUHN"},
+  {"ID":1481,"Name":"Joe Angelino","Short":"ANGELINO"},{"ID":1566,"Name":"Andrea Bailey","Short":"BAILEY"},
+  {"ID":1466,"Name":"Michael Durso","Short":"DURSO"},{"ID":1150,"Name":"John K. Mikulin","Short":"MIKULIN"},
+  {"ID":1529,"Name":"Samuel Pirozzolo","Short":"PIROZZOLO"},{"ID":1245,"Name":"Mike Reilly","Short":"REILLY"},
+  {"ID":1480,"Name":"Matthew Simpson","Short":"SIMPSON"},{"ID":1536,"Name":"Matthew Slater","Short":"SLATER"},
+  {"ID":1475,"Name":"Michael Tannousis","Short":"TANNOUSIS"}
+ ],
+ "Title":"Relates to fixing a maximum interest rate for credit cards issued or used in this state",
  "Summary":"Fixes the maximum interest rate for credit cards issued or used in this state at 10%.",
+ "LawSection":"Banking Law","LawCode":"Amd §14-a, Bank L; add §515-a, Gen Bus L",
+ "ActClause":"AN ACT to amend the banking law and the general business law, in relation to capping the interest rate on credit cards for personal use; and providing for the repeal of such provisions upon the expiration thereof",
  "PreviousVersions":["A7020-2025"]
 }
